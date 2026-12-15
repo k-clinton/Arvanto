@@ -48,8 +48,8 @@ export function VideoBanner() {
 
   return (
     <section ref={sectionRef} className="py-12 bg-page dark:bg-page-dark">
-      <div className="container max-w-8xl mx-auto px-5 2xl:px-0">
-        <div className="relative overflow-hidden rounded-t-2xl bg-gradient-to-br from-dark via-[#123a52] to-skyblue">
+      <div className="w-full">
+        <div className="relative flex min-h-[420px] items-center justify-center overflow-hidden bg-gradient-to-br from-dark via-[#123a52] to-skyblue sm:min-h-[500px] lg:min-h-[65vh]">
           <video
             ref={videoRef}
             className={`absolute inset-0 z-0 h-full w-full object-cover transition-opacity duration-500 ${
@@ -63,9 +63,9 @@ export function VideoBanner() {
             onPlaying={() => setHasStarted(true)}
             aria-label="Background video showing digital transformation"
           >
-            <source src="/videos/banner.mp4" type="video/mp4" />
+            <source src="/videos/business_meeting.mp4" type="video/mp4" />
           </video>
-          <div className="relative z-10 lg:py-48 md:py-28 py-12 sm:py-16 px-4">
+          <div className="relative z-10 w-full px-4 py-16 sm:py-20 lg:py-24">
             <div className="flex flex-col items-center gap-6 sm:gap-8">
               <h2 className="text-white lg:text-52 md:text-40 text-2xl sm:text-3xl max-w-full sm:max-w-3/4 text-center font-medium leading-tight drop-shadow-md">
                 Enter a realm where bold strategy and artificial intelligence unite.
@@ -81,7 +81,7 @@ export function VideoBanner() {
         </div>
 
         {/* Marquee Banner */}
-        <div className="w-full py-5 bg-primary rounded-b-2xl overflow-hidden">
+        <div className="w-full py-5 bg-primary overflow-hidden">
           <div className="flex items-center gap-40 animate-slide">
             <p className="text-white font-semibold uppercase text-sm tracking-widest whitespace-nowrap relative after:absolute after:w-20 after:h-px after:bg-white after:top-2.5 after:-right-32">
               STRATEGY & GROWTH — TURNING COMPLEXITY INTO OPPORTUNITY!
