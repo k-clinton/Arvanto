@@ -88,12 +88,12 @@ export default function IndustriesPage() {
                 >
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className="group/link absolute bottom-5 right-5 z-10 inline-flex items-center gap-2 bg-black/70 px-4 py-3 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-primary">
+                <span className="absolute bottom-5 right-5 z-10 inline-flex items-center gap-2 bg-black/70 px-4 py-3 text-sm font-bold text-white backdrop-blur-sm transition-colors group-hover:bg-primary">
                   Explore {ind.name}
                   <Icon
                     icon="ph:arrow-up-right-bold"
                     aria-hidden="true"
-                    className="h-4 w-4 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"
+                    className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   />
                 </span>
               </Link>
@@ -104,7 +104,12 @@ export default function IndustriesPage() {
                 }`}
               >
                 <h3 className="text-2xl font-bold leading-tight sm:text-3xl md:text-4xl">
-                  {ind.name}
+                  <Link
+                    href={`/industries/${ind.slug}`}
+                    className="text-dark transition-colors hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary dark:text-white dark:hover:text-primary"
+                  >
+                    {ind.name}
+                  </Link>
                 </h3>
                 {ind.listingContent ? (
                   <div className="max-w-2xl space-y-4 text-sm leading-relaxed text-dark/70 dark:text-white/70 sm:text-base">
