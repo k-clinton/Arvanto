@@ -40,11 +40,10 @@ export function PageHero({
 
   useEffect(() => {
     const hero = heroRef.current;
-    const imageLayer = imageLayerRef.current;
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
-    if (!hero || !imageLayer || prefersReducedMotion) {
+    if (!hero || !imageLayerRef.current || prefersReducedMotion) {
       return;
     }
 
@@ -56,7 +55,9 @@ export function PageHero({
       const scrolledDistance = initialTop - hero.getBoundingClientRect().top;
       const offset = Math.min(Math.max(scrolledDistance * 0.25, 0), 64);
       const backgroundPosition = `center calc(50% + ${offset}px)`;
-      imageLayer.style.backgroundPosition = backgroundPosition;
+      if (imageLayerRef.current) {
+        imageLayerRef.current.style.backgroundPosition = backgroundPosition;
+      }
       if (previousImageLayerRef.current) {
         previousImageLayerRef.current.style.backgroundPosition = backgroundPosition;
       }
@@ -131,9 +132,10 @@ export function PageHero({
       <div className="absolute inset-0 overflow-hidden bg-dark">
         <div
           ref={imageLayerRef}
+          key={activeIndex}
           role={imageAlt ? "img" : undefined}
           aria-label={imageAlt || undefined}
-          className="absolute inset-0 bg-cover bg-center bg-fixed motion-reduce:bg-scroll"
+          className="page-hero-image-ken-burns absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage: `url("${images[activeIndex]}")`,
             backgroundPosition: "center center",
@@ -143,7 +145,7 @@ export function PageHero({
           <div
             ref={previousImageLayerRef}
             aria-hidden="true"
-            className={`absolute inset-0 bg-cover bg-center bg-fixed transition-opacity duration-1000 motion-reduce:bg-scroll motion-reduce:transition-none ${
+            className={`absolute inset-0 bg-cover bg-center transition-opacity duration-1000 motion-reduce:transition-none ${
               isFading ? "opacity-0" : "opacity-100"
             }`}
             style={{
