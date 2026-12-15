@@ -109,6 +109,75 @@
   transform: scale(1.035);
 }
 
+.industry-card:has(
+    .industry-image-link:hover,
+    .industry-title-link:hover,
+    .industry-subtitle-link:hover,
+    .industry-image-link:focus-visible,
+    .industry-title-link:focus-visible,
+    .industry-subtitle-link:focus-visible
+  )
+  .industry-image {
+  @apply scale-105;
+}
+
+.industry-card:has(
+    .industry-image-link:hover,
+    .industry-title-link:hover,
+    .industry-subtitle-link:hover,
+    .industry-image-link:focus-visible,
+    .industry-title-link:focus-visible,
+    .industry-subtitle-link:focus-visible
+  )
+  .industry-title-link,
+.industry-card:has(
+    .industry-image-link:hover,
+    .industry-title-link:hover,
+    .industry-subtitle-link:hover,
+    .industry-image-link:focus-visible,
+    .industry-title-link:focus-visible,
+    .industry-subtitle-link:focus-visible
+  )
+  .industry-subtitle-link {
+  @apply text-primary;
+}
+
+.industry-card:has(
+    .industry-image-link:hover,
+    .industry-title-link:hover,
+    .industry-subtitle-link:hover,
+    .industry-image-link:focus-visible,
+    .industry-title-link:focus-visible,
+    .industry-subtitle-link:focus-visible
+  )
+  .industry-tagline {
+  @apply text-white;
+}
+
+.industry-card:has(
+    .industry-image-link:hover,
+    .industry-title-link:hover,
+    .industry-subtitle-link:hover,
+    .industry-image-link:focus-visible,
+    .industry-title-link:focus-visible,
+    .industry-subtitle-link:focus-visible
+  )
+  .industry-explore-link {
+  @apply bg-primary;
+}
+
+.industry-card:has(
+    .industry-image-link:hover,
+    .industry-title-link:hover,
+    .industry-subtitle-link:hover,
+    .industry-image-link:focus-visible,
+    .industry-title-link:focus-visible,
+    .industry-subtitle-link:focus-visible
+  )
+  .industry-explore-icon {
+  @apply translate-x-0.5 -translate-y-0.5;
+}
+
 .service-cta-arrow {
   transition: transform 300ms ease;
 }
