@@ -49,7 +49,7 @@ export function VideoBanner() {
   return (
     <section ref={sectionRef} className="py-12 bg-page dark:bg-page-dark">
       <div className="w-full">
-        <div className="relative flex min-h-[460px] items-center justify-center overflow-hidden bg-gradient-to-br from-dark via-[#123a52] to-skyblue sm:min-h-[540px] lg:min-h-[72vh]">
+        <div className="relative flex min-h-[540px] items-center justify-center overflow-hidden bg-gradient-to-br from-dark via-[#123a52] to-skyblue sm:min-h-[540px] lg:min-h-[72vh]">
           <video
             ref={videoRef}
             className={`absolute inset-0 z-0 h-full w-full object-cover transition-opacity duration-500 ${
@@ -68,7 +68,7 @@ export function VideoBanner() {
           <div className="relative z-10 w-full px-4 py-16 sm:py-20 lg:py-24">
             <div className="flex flex-col items-center gap-6 sm:gap-8">
               <h2 className="text-white lg:text-52 md:text-40 text-2xl sm:text-3xl max-w-full sm:max-w-3/4 text-center font-medium leading-tight drop-shadow-md">
-                Enter a realm where bold strategy and artificial intelligence unite.
+                We are here to make sure your business succeeds in the digital world. 
               </h2>
               <Link
                 className="bg-white py-3.5 sm:py-4 px-7 sm:px-8 rounded-full text-dark hover:bg-primary hover:text-white duration-300 font-semibold transition text-sm sm:text-base text-center"
