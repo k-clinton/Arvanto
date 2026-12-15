@@ -80,23 +80,6 @@ export function VideoBanner() {
           </div>
         </div>
 
-        {/* Marquee Banner */}
-        <div className="w-full py-5 bg-primary overflow-hidden">
-          <div className="flex items-center gap-40 animate-slide">
-            <p className="text-white font-semibold uppercase text-sm tracking-widest whitespace-nowrap relative after:absolute after:w-20 after:h-px after:bg-white after:top-2.5 after:-right-32">
-              STRATEGY & GROWTH — TURNING COMPLEXITY INTO OPPORTUNITY!
-            </p>
-            <p className="text-white font-semibold uppercase text-sm tracking-widest whitespace-nowrap relative after:absolute after:w-20 after:h-px after:bg-white after:top-2.5 after:-right-32">
-              COMBINING DATA, AI & QUANTITATIVE INTELLIGENCE FOR SCALABLE VALUE!
-            </p>
-            <p className="text-white font-semibold uppercase text-sm tracking-widest whitespace-nowrap relative after:absolute after:w-20 after:h-px after:bg-white after:top-2.5 after:-right-32">
-              GLOBAL BUSINESS TRANSFORMATION CONSULTANCY FOUNDED IN AFRICA!
-            </p>
-            <p className="text-white font-semibold uppercase text-sm tracking-widest whitespace-nowrap relative after:absolute after:w-20 after:h-px after:bg-white after:top-2.5 after:-right-32">
-              STRATEGY & GROWTH — TURNING COMPLEXITY INTO OPPORTUNITY!
-            </p>
-          </div>
-        </div>
       </div>
     </section>
   );
