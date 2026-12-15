@@ -60,7 +60,7 @@ export default function IndustriesPage() {
           {INDUSTRIES.map((ind, index) => (
             <article
               key={ind.id}
-              className="grid gap-7 py-9 sm:py-12 md:grid-cols-12 md:items-stretch md:gap-10 lg:gap-16"
+              className="group/industry grid gap-7 py-9 sm:py-12 md:grid-cols-12 md:items-stretch md:gap-10 lg:gap-16"
             >
               <Link
                 href={`/industries/${ind.slug}`}
@@ -73,13 +73,13 @@ export default function IndustriesPage() {
                   alt=""
                   fill
                   sizes="(max-width: 768px) 100vw, 42vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  className="object-cover transition-transform duration-700 ease-out group-hover/industry:scale-105"
                 />
                 <span
                   aria-hidden="true"
                   className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"
                 />
-                <span className="absolute left-4 top-4 z-10 text-xs font-bold uppercase tracking-widest text-primary sm:left-6 sm:top-6">
+                <span className="absolute left-4 top-4 z-10 text-xs font-bold uppercase tracking-widest text-primary transition-colors group-hover/industry:text-white sm:left-6 sm:top-6">
                   {ind.tagline}
                 </span>
                 <span
@@ -88,12 +88,12 @@ export default function IndustriesPage() {
                 >
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className="absolute bottom-5 right-5 z-10 inline-flex items-center gap-2 bg-black/70 px-4 py-3 text-sm font-bold text-white backdrop-blur-sm transition-colors group-hover:bg-primary">
+                <span className="absolute bottom-5 right-5 z-10 inline-flex items-center gap-2 bg-black/70 px-4 py-3 text-sm font-bold text-white backdrop-blur-sm transition-colors group-hover/industry:bg-primary">
                   Explore {ind.name}
                   <Icon
                     icon="ph:arrow-up-right-bold"
                     aria-hidden="true"
-                    className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    className="h-4 w-4 transition-transform group-hover/industry:translate-x-0.5 group-hover/industry:-translate-y-0.5"
                   />
                 </span>
               </Link>
@@ -106,15 +106,20 @@ export default function IndustriesPage() {
                 <h3 className="text-2xl font-bold leading-tight sm:text-3xl md:text-4xl">
                   <Link
                     href={`/industries/${ind.slug}`}
-                    className="text-dark transition-colors hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary dark:text-white dark:hover:text-primary"
+                    className="text-dark transition-colors hover:text-primary group-hover/industry:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary dark:text-white dark:hover:text-primary"
                   >
                     {ind.name}
                   </Link>
                 </h3>
                 {ind.listingContent ? (
                   <div className="max-w-2xl space-y-4 text-sm leading-relaxed text-dark/70 dark:text-white/70 sm:text-base">
-                    <h4 className="text-lg font-semibold leading-snug text-dark dark:text-white sm:text-xl">
-                      {ind.listingContent.subheading}
+                    <h4 className="text-lg font-semibold leading-snug sm:text-xl">
+                      <Link
+                        href={`/industries/${ind.slug}`}
+                        className="text-dark transition-colors hover:text-primary group-hover/industry:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary dark:text-white dark:hover:text-primary"
+                      >
+                        {ind.listingContent.subheading}
+                      </Link>
                     </h4>
                     {ind.listingContent.paragraphs.map((paragraph) => (
                       <p key={paragraph}>{paragraph}</p>
