@@ -97,10 +97,10 @@ export function SolutionsGrid() {
             </p>
           </div>
           <h2 className="text-3xl sm:text-40 lg:text-52 font-medium text-black dark:text-white text-center tracking-tight leading-tight mb-2">
-            Proven capability frameworks driving operational excellence.
+            Solutions that create measurable value.
           </h2>
           <p className="text-sm sm:text-base font-normal text-black/50 dark:text-white/50 text-center max-w-2xl mx-auto">
-            Targeted transformation solutions engineered to deliver quantifiable financial performance and long-term organizational resilience.
+            We design and deliver focused transformation solutions that improve performance, strengthen resilience, and produce clear financial results.
           </p>
         </div>
 
