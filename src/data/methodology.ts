@@ -11,7 +11,7 @@ export const METHODOLOGY_STEPS: MethodologyStep[] = [
     step: "01",
     title: "Discover",
     subtitle: "Understand the Business & Context",
-    description: "Immerse into enterprise realities, organizational structures, data ecosystems, and competitive market dynamics to establish baseline truth.",
+    description: "We immerse ourselves in the organisation’s realities, structures, data landscape, and competitive environment to establish a clear baseline.",
     keyOutputs: [
       "Diagnostic Mapping & Stakeholder Interviews",
       "Data Ecosystem & Infrastructure Audit",
@@ -22,7 +22,7 @@ export const METHODOLOGY_STEPS: MethodologyStep[] = [
     step: "02",
     title: "Diagnose",
     subtitle: "Identify Problems & Growth Levers",
-    description: "Isolate high friction operational bottlenecks, structural inefficiencies, capital misallocations, and untapped value creation levers.",
+    description: "We analyse performance gaps, structural constraints, and untapped opportunities with precision. Our goal is to identify the most impactful levers for growth and efficiency.",
     keyOutputs: [
       "Root Cause Failure Analysis",
       "Opportunity & Risk Inventory",
@@ -33,7 +33,7 @@ export const METHODOLOGY_STEPS: MethodologyStep[] = [
     step: "03",
     title: "Quantify",
     subtitle: "Determine Economic & Financial Impact",
-    description: "Apply rigorous quantitative, financial, and actuarial models to simulate scenarios and project net financial impact before capital commitment.",
+    description: "We apply rigorous quantitative, financial, and actuarial models to simulate scenarios and project net financial impact before capital commitment.",
     keyOutputs: [
       "Financial & Economic Valuation Model",
       "Scenario Stress-Testing Matrix",
