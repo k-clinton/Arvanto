@@ -15,7 +15,7 @@ export function WhoWeAreSection() {
 
           <div className="col-span-12 border-t border-black/10 pt-7 dark:border-white/10 lg:col-span-7 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
             <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-              Arvanto is a global business transformation and value creation advisory founded in Africa. We work with boards and executive teams who need more than traditional consulting — organisations that require rigorous strategy, advanced data and AI capabilities, and disciplined execution under one roof.
+              Arvanto is a global business transformation and value creation advisory founded in Africa. We work with boards and executive teams who need more than traditional, organisations that require rigorous strategy, advanced data and AI capabilities, and disciplined execution under one roof.
             </p>
 
             <p className="mt-5 text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
