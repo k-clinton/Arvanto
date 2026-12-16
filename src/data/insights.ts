@@ -19,7 +19,7 @@ export const INSIGHTS: Insight[] = [
     category: "AI & Technology",
     date: "Sep 02, 2026",
     readTime: "6 min read",
-    excerpt: "Moving beyond passive chatbots to deploy decision making AI agents that execute complex workflow tasks and model strategic outcomes.",
+    excerpt: "How organisations can move beyond pilots and embed autonomous AI agents into core strategic and operational workflows.",
     content: "Enterprise leadership is shifting from manual decision analytics to autonomous intelligence systems. Discover how leading organizations are integrating AI agents directly into supply chains, financial risk models, and customer operations...",
     image: "/images/page-hero-technology.jpg",
     author: "Arvanto Intelligence Practice"
