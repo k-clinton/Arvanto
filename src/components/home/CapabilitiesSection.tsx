@@ -20,10 +20,10 @@ export function CapabilitiesSection() {
               Core Capabilities
             </p>
             <h2 className="text-3xl sm:text-40 lg:text-52 mt-3 mb-2 lg:max-w-full font-medium leading-[1.2] text-dark dark:text-white">
-              Transforming businesses with integrated capabilities.
+              Integrated capabilities that drive transformation.
             </h2>
             <p className="text-dark/60 dark:text-white/60 text-base sm:text-lg lg:max-w-full leading-relaxed md:max-w-3/4">
-              From high yield corporate strategy and autonomous AI engines to balance sheet stress testing and operating model transformation.
+              From corporate strategy and autonomous AI systems to risk intelligence and operating model redesign, our capabilities work together to deliver measurable results.
             </p>
             <Link
               className="py-3.5 sm:py-4 px-7 sm:px-8 bg-primary text-sm sm:text-base leading-4 inline-block w-fit text-white rounded-full font-semibold mt-6 sm:mt-8 hover:bg-dark duration-300 transition"
