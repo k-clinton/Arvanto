@@ -31,7 +31,7 @@ export const INSIGHTS: Insight[] = [
     category: "Transformation",
     date: "Aug 28, 2026",
     readTime: "8 min read",
-    excerpt: "Why 70% of digital transformations fail to realize expected margins and how mathematical scenario modelling bridges the execution gap.",
+    excerpt: "A practical framework for measuring financial ROI when redesigning operating models and transformation programmes.",
     content: "Transformation initiatives often falter due to qualitative goals without quantitative feedback loops. In this briefing, we break down our 5 Stage Methodology for tracking financial metrics at every milestone...",
     image: "/images/page-hero-strategy.jpg",
     author: "Arvanto Advisory Team"
@@ -43,7 +43,7 @@ export const INSIGHTS: Insight[] = [
     category: "Risk & Performance",
     date: "Aug 15, 2026",
     readTime: "5 min read",
-    excerpt: "How regional enterprises in Kenya and across Africa are leveraging quantitative risk models to protect balance sheets against FX volatility.",
+    excerpt: "How boards and executive teams can use scenario analysis to strengthen resilience in volatile economic conditions.",
     content: "Market volatility across developing economies requires real time stress testing rather than annual budget reviews. We explore balance sheet resilience strategies tailored for East African enterprise contexts...",
     image: "/images/page-hero-finance.jpg",
     author: "Arvanto Risk Practice"
