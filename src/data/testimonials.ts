@@ -20,7 +20,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: "2",
-    quote: "The quantitative rigor Arvanto brought to our capital planning and risk stress-testing gave our board total confidence during market turbulence. They execute with remarkable speed.",
+    quote: "The quantitative rigor Arvanto brought to our capital planning and risk stress testing gave our board total confidence during market turbulence. They execute with remarkable speed.",
     author: "Aminat Al Mansoor",
     role: "Head of Strategy & Growth",
     organization: "East Africa Infrastructure Holdings",
