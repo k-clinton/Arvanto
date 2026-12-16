@@ -2,8 +2,8 @@ export function WhoWeAreSection() {
   return (
     <section className="relative overflow-hidden py-16 sm:py-24">
       <div className="container relative z-10 mx-auto max-w-8xl px-5 2xl:px-0">
-        <div className="grid grid-cols-12 gap-8 lg:gap-12">
-          <div className="col-span-12 lg:col-span-5">
+        <div className="grid grid-cols-12 gap-8 lg:gap-10">
+          <div className="col-span-12 lg:col-span-4">
             <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.24em] text-primary sm:text-sm">
               <span className="h-px w-8 bg-primary" aria-hidden="true" />
               Who We Are
@@ -13,7 +13,7 @@ export function WhoWeAreSection() {
             </h2>
           </div>
 
-          <div className="col-span-12 border-t border-black/10 pt-7 dark:border-white/10 lg:col-span-7 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
+          <div className="col-span-12 border-t border-black/10 pt-7 dark:border-white/10 lg:col-span-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
             <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
               Arvanto is a global business transformation and value creation advisory founded in Africa. We work with boards and executive teams who need more than traditional, organisations that require rigorous strategy, advanced data and AI capabilities, and disciplined execution under one roof.
             </p>
