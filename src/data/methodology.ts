@@ -44,7 +44,7 @@ export const METHODOLOGY_STEPS: MethodologyStep[] = [
     step: "04",
     title: "Transform",
     subtitle: "Implement Solutions & AI Engines",
-    description: "Deploy multidisciplinary transformation pods to integrate AI agents, overhaul operating processes, and execute change management.",
+    description: "We deploy multidisciplinary transformation pods to integrate AI agents, overhaul operating processes, and execute change management.",
     keyOutputs: [
       "Transformation Management Office (TMO)",
       "Custom AI & Data System Deployment",
@@ -55,7 +55,7 @@ export const METHODOLOGY_STEPS: MethodologyStep[] = [
     step: "05",
     title: "Scale",
     subtitle: "Monitor, Optimize & Expand",
-    description: "Embed continuous feedback loops, real time KPI dashboards, and governance frameworks to guarantee permanent value retention and scale.",
+    description: "We embed continuous feedback loops, real time KPI dashboards, and governance frameworks to guarantee permanent value retention and scale.",
     keyOutputs: [
       "Real time Executive Dashboard",
       "Post Implementation Performance Audit",
