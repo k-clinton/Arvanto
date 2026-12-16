@@ -12,13 +12,13 @@ export function InsightsSection() {
           <div>
             <p className="text-dark/75 dark:text-white/75 text-sm sm:text-base font-semibold flex items-center gap-2">
               <Icon icon="ph:newspaper-clipping-bold" className="text-primary text-xl" />
-              Insights & Thought Leadership
+              Insights & Research
             </p>
             <h2 className="text-3xl sm:text-40 lg:text-52 font-medium dark:text-white mt-2">
               Business Transformation Insights
             </h2>
             <p className="text-dark/50 dark:text-white/50 text-sm sm:text-base mt-1">
-              Stay ahead with executive briefings, AI implementation guides, and quantitative research.
+              Executive briefings, practical AI guidance, and quantitative research for leaders navigating complexity.
             </p>
           </div>
           <Link
