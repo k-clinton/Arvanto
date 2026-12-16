@@ -77,7 +77,7 @@ export function MethodologyFAQ() {
             </h2>
             <p className="text-sm sm:text-base text-dark/50 dark:text-white/50 mb-6 sm:mb-8 leading-relaxed">
               {activeTab === "methodology"
-                ? "Our systematic approach ensures total transparency, mathematical ROI validation, and long-term sustainability at every milestone."
+                ? "We follow a clear and rigorous process that prioritises transparency, quantified impact, and sustainable execution at every stage."
                 : "Clear answers on how we partner with enterprise leaders, structure engagements, and quantify value."}
             </p>
 
