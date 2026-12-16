@@ -35,18 +35,18 @@ export function AdvisorySpotlight() {
                 Arvanto Advisory Spotlight
               </p>
               <h2 className="text-3xl sm:text-40 lg:text-52 font-medium text-dark dark:text-white mt-2">
-                Enterprise Operating Model Shift
+                Enterprise Operating Model & AI Shift
               </h2>
               <div className="flex items-center gap-2 mt-2">
                 <Icon icon="ph:map-pin-bold" className="text-primary w-4 h-4 shrink-0" />
                 <p className="text-dark/50 dark:text-white/50 text-sm sm:text-base">
-                  Financial Services & Corporate Clients
+                  Nairobi, Kenya | East Africa
                 </p>
               </div>
             </div>
 
             <p className="text-sm sm:text-base text-dark/60 dark:text-white/60 leading-relaxed">
-              Arvanto Advisory embedded alongside leadership to restructure an East African financial conglomerate. By combining high yield growth strategy, custom AI agent workflows, and quantitative capital stress testing, we unlocked 3.4x ROI and reduced operational friction by 65%.
+              Arvanto worked closely with the leadership team of a major East African financial conglomerate to redesign its operating model. By combining growth strategy, custom AI agent workflows, and quantitative capital stress testing, the engagement delivered 3.4x ROI and reduced operational friction by 65%.
             </p>
 
             {/* 4 Feature Badges */}
@@ -76,7 +76,7 @@ export function AdvisorySpotlight() {
                 <div className="bg-dark/5 dark:bg-white/5 p-2.5 sm:p-3 rounded-lg text-primary shrink-0">
                   <Icon icon="ph:gear-six-bold" className="w-5 h-5 sm:w-6 sm:h-6" />
                 </div>
-                <h6 className="text-xs sm:text-sm font-semibold text-dark dark:text-white">TMO Execution</h6>
+                <h6 className="text-xs sm:text-sm font-semibold text-dark dark:text-white">Transformation Execution</h6>
               </div>
             </div>
 
