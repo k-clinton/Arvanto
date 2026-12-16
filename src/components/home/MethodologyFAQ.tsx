@@ -68,7 +68,7 @@ export function MethodologyFAQ() {
 
             <p className="text-dark/75 dark:text-white/75 text-sm sm:text-base font-semibold flex items-center gap-2">
               <Icon icon="ph:question-bold" className="text-xl sm:text-2xl text-primary" />
-              {activeTab === "methodology" ? "Execution Methodology" : "Frequently Asked Questions"}
+              {activeTab === "methodology" ? "Our Approach" : "Frequently Asked Questions"}
             </p>
             <h2 className="text-3xl sm:text-40 lg:text-52 leading-[1.2] font-medium text-dark dark:text-white mt-2 mb-3 sm:mb-4">
               {activeTab === "methodology"
