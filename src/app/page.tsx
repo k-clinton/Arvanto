@@ -1,4 +1,5 @@
 import { HeroSection } from "@/components/home/HeroSection";
+import { WhoWeAreSection } from "@/components/home/WhoWeAreSection";
 import { CapabilitiesSection } from "@/components/home/CapabilitiesSection";
 import { SolutionsGrid } from "@/components/home/SolutionsGrid";
 import { AdvisorySpotlight } from "@/components/home/AdvisorySpotlight";
@@ -11,6 +12,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <WhoWeAreSection />
       <CapabilitiesSection />
       <SolutionsGrid />
       <AdvisorySpotlight />
