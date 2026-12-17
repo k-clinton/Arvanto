@@ -247,19 +247,6 @@
   animation: hero-image-ken-burns-right 4500ms linear forwards;
 }
 
-.page-hero-image-ken-burns {
-  animation: page-hero-image-ken-burns 8s linear forwards;
-}
-
-@keyframes page-hero-image-ken-burns {
-  from {
-    transform: scale(1.04) translate3d(1%, 0, 0);
-  }
-  to {
-    transform: scale(1.1) translate3d(-1%, -0.5%, 0);
-  }
-}
-
 .hero-slide-progress {
   animation: hero-slide-progress-fill 6500ms linear forwards;
 }
@@ -285,8 +272,7 @@
   }
 
   .hero-image-ken-burns-left,
-  .hero-image-ken-burns-right,
-  .page-hero-image-ken-burns {
+  .hero-image-ken-burns-right {
     animation: none;
     transform: none;
   }
