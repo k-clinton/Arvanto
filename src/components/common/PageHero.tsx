@@ -31,11 +31,8 @@ export function PageHero({
   children,
 }: PageHeroProps) {
   const heroRef = useRef<HTMLElement>(null);
-  const imageLayerRef = useRef<HTMLDivElement>(null);
-  const previousImageLayerRef = useRef<HTMLDivElement>(null);
+  const imageLayersRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
-  const [previousIndex, setPreviousIndex] = useState<number | null>(null);
-  const [isFading, setIsFading] = useState(false);
   const activeIndexRef = useRef(0);
   const imagesRef = useRef(images);
   imagesRef.current = images;
@@ -45,7 +42,7 @@ export function PageHero({
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
-    if (!hero || !imageLayerRef.current || prefersReducedMotion) {
+    if (!hero || !imageLayersRef.current || prefersReducedMotion) {
       return;
     }
 
@@ -57,12 +54,11 @@ export function PageHero({
       const scrolledDistance = initialTop - hero.getBoundingClientRect().top;
       const offset = Math.min(Math.max(scrolledDistance * 0.25, 0), 64);
       const backgroundPosition = `center calc(50% + ${offset}px)`;
-      if (imageLayerRef.current) {
-        imageLayerRef.current.style.backgroundPosition = backgroundPosition;
-      }
-      if (previousImageLayerRef.current) {
-        previousImageLayerRef.current.style.backgroundPosition = backgroundPosition;
-      }
+      imageLayersRef.current
+        ?.querySelectorAll<HTMLElement>(".page-hero-image-layer")
+        .forEach((imageLayer) => {
+          imageLayer.style.backgroundPosition = backgroundPosition;
+        });
     };
 
     const handleScroll = () => {
@@ -90,9 +86,6 @@ export function PageHero({
       return;
     }
 
-    let fadeTimeout: number | undefined;
-    let fadeFrame: number | undefined;
-
     const interval = window.setInterval(() => {
       const currentIndex = activeIndexRef.current;
       const imageCount = imagesRef.current.length;
@@ -101,28 +94,11 @@ export function PageHero({
         nextIndex >= currentIndex ? nextIndex + 1 : nextIndex;
 
       activeIndexRef.current = nextIndexWithoutCurrent;
-      setPreviousIndex(currentIndex);
-      setIsFading(false);
       setActiveIndex(nextIndexWithoutCurrent);
-      fadeFrame = window.requestAnimationFrame(() => setIsFading(true));
-
-      if (fadeTimeout !== undefined) {
-        window.clearTimeout(fadeTimeout);
-      }
-      fadeTimeout = window.setTimeout(() => {
-        setPreviousIndex(null);
-        setIsFading(false);
-      }, 1000);
     }, PAGE_HERO_SLIDE_DURATION_MS);
 
     return () => {
       window.clearInterval(interval);
-      if (fadeTimeout !== undefined) {
-        window.clearTimeout(fadeTimeout);
-      }
-      if (fadeFrame !== undefined) {
-        window.cancelAnimationFrame(fadeFrame);
-      }
     };
   }, []);
 
@@ -133,34 +109,37 @@ export function PageHero({
     >
       <div className="absolute inset-0 overflow-hidden bg-dark">
         <div
-          ref={imageLayerRef}
-          key={activeIndex}
+          ref={imageLayersRef}
           role={imageAlt ? "img" : undefined}
           aria-label={imageAlt || undefined}
-          className={`absolute inset-0 bg-cover bg-center hero-image-pan-${
-            activeIndex % 2 === 0 ? "left" : "right"
-          } hero-image-ken-burns-${activeIndex % 2 === 0 ? "left" : "right"}`}
-          style={{
-            backgroundImage: `url("${images[activeIndex]}")`,
-            backgroundPosition: "center center",
-            animationDuration: `${PAGE_HERO_SLIDE_DURATION_MS}ms`,
-          }}
-        />
-        {previousIndex !== null && (
-          <div
-            ref={previousImageLayerRef}
-            aria-hidden="true"
-            className={`absolute inset-0 bg-cover bg-center hero-image-pan-${
-              previousIndex % 2 === 0 ? "left" : "right"
-            } transition-opacity duration-1000 motion-reduce:bg-scroll motion-reduce:transition-none ${
-              isFading ? "opacity-0" : "opacity-100"
-            }`}
-            style={{
-              backgroundImage: `url("${images[previousIndex]}")`,
-              backgroundPosition: "center center",
-            }}
-          />
-        )}
+          aria-hidden={imageAlt ? undefined : true}
+          className="absolute inset-0"
+        >
+          {images.map((image, index) => {
+            const direction = index % 2 === 0 ? "left" : "right";
+            const isActive = index === activeIndex;
+
+            return (
+              <div
+                key={`${image}-${index}`}
+                className={`page-hero-image-layer absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out hero-image-pan-${direction} ${
+                  isActive
+                    ? `opacity-100 hero-image-ken-burns-${direction}`
+                    : "opacity-0"
+                }`}
+                style={{
+                  backgroundImage: `url("${image}")`,
+                  backgroundPosition: "center center",
+                  ...(isActive
+                    ? {
+                        animationDuration: `${PAGE_HERO_SLIDE_DURATION_MS}ms`,
+                      }
+                    : {}),
+                }}
+              />
+            );
+          })}
+        </div>
       </div>
       <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/20" />
       <div className="container relative z-10 max-w-8xl mx-auto px-5 2xl:px-0 py-10 sm:py-16 text-white">
