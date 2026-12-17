@@ -13,7 +13,7 @@ export default function PrivacyPolicyPage() {
   const lastUpdated = "September 15, 2026";
 
   return (
-    <div className="pb-16 bg-page dark:bg-page-dark text-dark dark:text-white">
+    <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="Privacy & Trust"
         title="Privacy Policy"
@@ -32,8 +32,8 @@ export default function PrivacyPolicyPage() {
       </PageHero>
 
       {/* Content Container */}
-      <div className="container max-w-5xl mx-auto px-4 sm:px-5 2xl:px-0 py-4 sm:py-8">
-        <div className="space-y-8 sm:space-y-12 text-dark/80 dark:text-white/80 leading-relaxed">
+      <div className="container max-w-5xl mx-auto px-4 sm:px-5 2xl:px-0 py-8 sm:py-12">
+        <div className="space-y-16 sm:space-y-24 text-dark/80 dark:text-white/80 leading-relaxed">
           {/* Section 1 */}
           <section className="p-6 sm:p-8 md:p-10 rounded-3xl border border-dark/10 dark:border-white/10 bg-dark/[0.02] dark:bg-white/[0.02]">
             <div className="flex items-center gap-3 mb-4">
