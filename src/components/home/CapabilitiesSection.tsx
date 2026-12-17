@@ -10,7 +10,7 @@ export function CapabilitiesSection() {
   const cap4 = CAPABILITIES[3]; // Risk & Performance (3 cols)
 
   return (
-    <section className="relative overflow-hidden py-16 sm:py-24">
+    <section className="relative overflow-hidden py-8 sm:py-12">
       <div className="container max-w-8xl mx-auto px-5 2xl:px-0 relative z-10">
         <div className="grid grid-cols-12 items-center gap-6 sm:gap-10">
           {/* Header Text (Col 6) */}
