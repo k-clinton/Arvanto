@@ -204,11 +204,6 @@ export default function AboutPage() {
                 Meet the team.
               </h2>
             </div>
-            <p className="max-w-xl text-sm leading-relaxed text-dark/70 dark:text-white/70">
-              Maxwell&apos;s name and founder role are confirmed. The other
-              profiles and all three illustrated portraits are draft
-              placeholders to replace before publishing.
-            </p>
           </div>
 
           <div className="grid gap-12 md:grid-cols-3 md:gap-8">
