@@ -6,9 +6,9 @@ import { Icon } from "@iconify/react";
 export function Footer() {
   return (
     <footer className="relative z-10 bg-dark" data-scroll-to-top-contrast="">
-      <div className="container mx-auto max-w-8xl pt-14 px-4 sm:px-6 lg:px-0">
+      <div className="container mx-auto max-w-8xl pt-8 sm:pt-12 px-4 sm:px-6 lg:px-0">
         {/* Newsletter / Subscription Bar */}
-        <div className="flex lg:items-center justify-between items-start lg:items-end lg:gap-11 pb-14 border-b border-white/10 lg:flex-nowrap flex-wrap gap-6">
+        <div className="flex lg:items-center justify-between items-start lg:items-end lg:gap-11 pb-8 sm:pb-12 border-b border-white/10 lg:flex-nowrap flex-wrap gap-6">
           <p className="text-white text-sm lg:max-w-1/5">
             Stay updated with Arvanto&apos;s latest transformation insights, research briefings, and executive reports.
           </p>
@@ -46,7 +46,7 @@ export function Footer() {
         </div>
 
         {/* Main Footer Body */}
-        <div className="py-12 sm:py-16 border-b border-white/10">
+        <div className="py-8 sm:py-12 border-b border-white/10">
           <div className="grid grid-cols-12 sm:gap-10 gap-y-8">
             <div className="md:col-span-7 col-span-12">
               <h2 className="text-white leading-[1.2] text-2xl sm:text-3xl md:text-40 font-medium mb-6 lg:max-w-3/4">
@@ -125,7 +125,7 @@ export function Footer() {
         </div>
 
         {/* Bottom Copyright Row */}
-        <div className="flex flex-col sm:flex-row justify-between items-center py-6 gap-4 text-center sm:text-left">
+        <div className="flex flex-col sm:flex-row justify-between items-center py-8 sm:py-12 gap-4 text-center sm:text-left">
           <p className="text-white/40 text-xs sm:text-sm">
             © 2026 Arvanto. Global Business Transformation & Value Creation Consultancy. All rights reserved.
           </p>
