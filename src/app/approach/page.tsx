@@ -5,7 +5,7 @@ import { PageHero } from "@/components/common/PageHero";
 
 export default function ApproachPage() {
   return (
-    <div className="pb-16 bg-page dark:bg-page-dark text-dark dark:text-white">
+    <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="Arvanto Methodology"
         title="Discover → Diagnose → Quantify → Transform → Scale"
@@ -19,7 +19,7 @@ export default function ApproachPage() {
       />
 
       {/* 5 Stages Detail */}
-      <div className="container max-w-8xl mx-auto px-4 sm:px-5 2xl:px-0 py-4 sm:py-8 space-y-8 sm:space-y-12">
+      <div className="container max-w-8xl mx-auto px-4 sm:px-5 2xl:px-0 py-8 sm:py-12 space-y-16 sm:space-y-24">
         {METHODOLOGY_STEPS.map((step) => (
           <div
             key={step.step}

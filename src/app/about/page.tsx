@@ -5,7 +5,7 @@ import { PageHero } from "@/components/common/PageHero";
 
 export default function AboutPage() {
   return (
-    <div className="pb-16 bg-page dark:bg-page-dark text-dark dark:text-white">
+    <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="About Arvanto"
         title="Turning Complexity into Opportunity."
@@ -19,7 +19,7 @@ export default function AboutPage() {
       />
 
       {/* Vision & Mission Grid */}
-      <div className="container max-w-8xl mx-auto px-5 2xl:px-0 py-4 sm:py-8">
+      <div className="container max-w-8xl mx-auto px-5 2xl:px-0 py-8 sm:py-12">
         <div className="grid md:grid-cols-2 gap-8 sm:gap-12 items-center mb-16 sm:mb-24">
           <div>
             <p className="text-primary font-semibold uppercase tracking-wider text-xs sm:text-sm">Our Mission</p>
@@ -44,7 +44,7 @@ export default function AboutPage() {
         </div>
 
         {/* Global Positioning & Heritage */}
-        <div className="bg-dark/5 dark:bg-white/5 rounded-3xl p-6 sm:p-12 md:p-16 mb-12 sm:mb-24">
+        <div className="bg-dark/5 dark:bg-white/5 rounded-3xl p-6 sm:p-12 md:p-16">
           <div className="max-w-3xl mx-auto text-center">
             <Icon icon="ph:globe-hemisphere-east-bold" className="text-primary text-4xl sm:text-5xl mx-auto mb-3 sm:mb-4" />
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">Global Footprint Rooted in Africa</h2>
