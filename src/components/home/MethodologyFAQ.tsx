@@ -22,20 +22,34 @@ export function MethodologyFAQ() {
           <div className="lg:sticky lg:top-24 lg:mx-0 mx-auto w-full self-start">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl h-[300px] sm:h-[420px] lg:h-[644px]">
               <Image
-                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
-                alt="Arvanto Transformation Methodology"
+                src={
+                  activeTab === "faqs"
+                    ? "/images/advisory_faq_image.jpg"
+                    : "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
+                }
+                alt={
+                  activeTab === "faqs"
+                    ? "Two professionals discussing a business question"
+                    : "Business data visualization"
+                }
                 fill
                 className="object-cover rounded-2xl"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark/95 via-dark/40 to-transparent p-5 sm:p-10 flex flex-col justify-end">
                 <span className="text-[11px] sm:text-xs uppercase tracking-widest text-primary font-bold bg-white/10 backdrop-blur-md px-3.5 py-1 rounded-full border border-white/20 w-fit">
-                  Arvanto Methodology
+                  {activeTab === "faqs"
+                    ? "Frequently Asked Questions"
+                    : "Arvanto Methodology"}
                 </span>
                 <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mt-3 sm:mt-4 leading-tight">
-                  Discover → Diagnose → Quantify → Transform → Scale
+                  {activeTab === "faqs"
+                    ? "Clear answers. Confident decisions."
+                    : "Discover → Diagnose → Quantify → Transform → Scale"}
                 </h3>
                 <p className="text-white/80 text-xs sm:text-sm mt-1.5 sm:mt-2 line-clamp-3 sm:line-clamp-none">
-                  A disciplined 5 stage framework engineered to turn complex systemic challenges into measurable financial results.
+                  {activeTab === "faqs"
+                    ? "Straightforward answers about how we work, what to expect, and how Arvanto can help your organization."
+                    : "A disciplined 5 stage framework engineered to turn complex systemic challenges into measurable financial results."}
                 </p>
               </div>
             </div>
