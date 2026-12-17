@@ -4,6 +4,8 @@ import { Icon } from "@iconify/react";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
+const PAGE_HERO_SLIDE_DURATION_MS = 5300;
+
 interface PageHeroProps {
   eyebrow: string;
   title: string;
@@ -111,7 +113,7 @@ export function PageHero({
         setPreviousIndex(null);
         setIsFading(false);
       }, 1000);
-    }, 3000);
+    }, PAGE_HERO_SLIDE_DURATION_MS);
 
     return () => {
       window.clearInterval(interval);
@@ -135,17 +137,22 @@ export function PageHero({
           key={activeIndex}
           role={imageAlt ? "img" : undefined}
           aria-label={imageAlt || undefined}
-          className="page-hero-image-ken-burns absolute inset-0 bg-cover bg-center"
+          className={`absolute inset-0 bg-cover bg-center hero-image-pan-${
+            activeIndex % 2 === 0 ? "left" : "right"
+          } hero-image-ken-burns-${activeIndex % 2 === 0 ? "left" : "right"}`}
           style={{
             backgroundImage: `url("${images[activeIndex]}")`,
             backgroundPosition: "center center",
+            animationDuration: `${PAGE_HERO_SLIDE_DURATION_MS}ms`,
           }}
         />
         {previousIndex !== null && (
           <div
             ref={previousImageLayerRef}
             aria-hidden="true"
-            className={`absolute inset-0 bg-cover bg-center transition-opacity duration-1000 motion-reduce:transition-none ${
+            className={`absolute inset-0 bg-cover bg-center hero-image-pan-${
+              previousIndex % 2 === 0 ? "left" : "right"
+            } transition-opacity duration-1000 motion-reduce:bg-scroll motion-reduce:transition-none ${
               isFading ? "opacity-0" : "opacity-100"
             }`}
             style={{
