@@ -1,6 +1,6 @@
 export function WhoWeAreSection() {
   return (
-    <section className="relative overflow-hidden py-16 sm:py-24">
+    <section className="relative overflow-hidden py-8 sm:py-12">
       <div className="container relative z-10 mx-auto max-w-8xl px-5 2xl:px-0">
         <div className="grid grid-cols-12 gap-8 lg:gap-10">
           <div className="col-span-12 lg:col-span-4">
