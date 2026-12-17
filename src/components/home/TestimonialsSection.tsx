@@ -53,7 +53,7 @@ export function TestimonialsSection() {
 
   return (
     <section
-      className="bg-dark relative overflow-hidden py-24 group/section select-none"
+      className="bg-dark relative overflow-hidden py-8 sm:py-12 group/section select-none"
       id="testimonial"
       data-scroll-to-top-contrast=""
       onTouchStart={onTouchStart}
