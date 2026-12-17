@@ -20,12 +20,7 @@ export function MethodologyFAQ() {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Sticky image on the left */}
           <div className="lg:sticky lg:top-24 lg:mx-0 mx-auto w-full self-start">
-            <div
-              className="relative overflow-hidden rounded-2xl bg-dark shadow-2xl"
-              style={{
-                aspectRatio: activeTab === "faqs" ? "1300 / 1470" : "600 / 751",
-              }}
-            >
+            <div className="relative grid grid-cols-1 items-start overflow-hidden rounded-2xl bg-dark shadow-2xl">
               <Image
                 src="/images/arvanto_advisory_methodology.jpg"
                 alt="Modern office buildings viewed from below"
@@ -33,7 +28,7 @@ export function MethodologyFAQ() {
                 height={751}
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 aria-hidden={activeTab !== "methodology"}
-                className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${
+                className={`col-start-1 row-start-1 block h-auto w-full transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${
                   activeTab === "methodology" ? "opacity-100" : "opacity-0"
                 }`}
               />
@@ -44,7 +39,7 @@ export function MethodologyFAQ() {
                 height={1470}
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 aria-hidden={activeTab !== "faqs"}
-                className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${
+                className={`col-start-1 row-start-1 block h-auto w-full transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${
                   activeTab === "faqs" ? "opacity-100" : "opacity-0"
                 }`}
               />
