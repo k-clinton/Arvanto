@@ -6,7 +6,7 @@ import { PageHero } from "@/components/common/PageHero";
 
 export default function ServicesPage() {
   return (
-    <div className="pb-16 bg-page dark:bg-page-dark text-dark dark:text-white">
+    <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="Arvanto Capabilities"
         title="6 Core Practices. End to End Execution."
@@ -20,7 +20,7 @@ export default function ServicesPage() {
       />
 
       {/* Practices List */}
-      <div className="container max-w-8xl mx-auto px-5 2xl:px-0 py-4 sm:py-8 space-y-12 sm:space-y-20">
+      <div className="container max-w-8xl mx-auto px-5 2xl:px-0 py-8 sm:py-12 space-y-16 sm:space-y-24">
         {CAPABILITIES.map((cap, index) => (
           <div
             key={cap.id}
