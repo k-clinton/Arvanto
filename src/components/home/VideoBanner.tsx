@@ -49,7 +49,7 @@ export function VideoBanner() {
   return (
     <section ref={sectionRef} className="py-12 bg-page dark:bg-page-dark">
       <div className="w-full">
-        <div className="relative flex aspect-video min-h-[600px] items-center justify-center overflow-hidden bg-gradient-to-br from-dark via-[#123a52] to-skyblue sm:min-h-0">
+        <div className="relative flex aspect-video min-h-[560px] items-center justify-center overflow-hidden bg-gradient-to-br from-dark via-[#123a52] to-skyblue sm:min-h-0">
           <video
             ref={videoRef}
             className={`absolute inset-0 z-0 h-full w-full object-contain transition-opacity duration-500 ${
