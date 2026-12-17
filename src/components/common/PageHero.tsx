@@ -33,6 +33,7 @@ export function PageHero({
   const heroRef = useRef<HTMLElement>(null);
   const imageLayersRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [visitedIndices, setVisitedIndices] = useState(() => new Set([0]));
   const activeIndexRef = useRef(0);
   const imagesRef = useRef(images);
   imagesRef.current = images;
@@ -95,6 +96,7 @@ export function PageHero({
 
       activeIndexRef.current = nextIndexWithoutCurrent;
       setActiveIndex(nextIndexWithoutCurrent);
+      setVisitedIndices((visited) => new Set(visited).add(nextIndexWithoutCurrent));
     }, PAGE_HERO_SLIDE_DURATION_MS);
 
     return () => {
@@ -118,11 +120,16 @@ export function PageHero({
           {images.map((image, index) => {
             const direction = index % 2 === 0 ? "left" : "right";
             const isActive = index === activeIndex;
+            const hasBeenActive = visitedIndices.has(index);
 
             return (
               <div
                 key={`${image}-${index}`}
-                className={`page-hero-image-layer absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out hero-image-pan-${direction} ${
+                className={`page-hero-image-layer absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out ${
+                  hasBeenActive
+                    ? `hero-image-pan-${direction}`
+                    : `hero-image-pan-start-${direction}`
+                } ${
                   isActive
                     ? `opacity-100 hero-image-ken-burns-${direction}`
                     : "opacity-0"
