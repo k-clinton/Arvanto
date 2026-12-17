@@ -152,7 +152,7 @@ export function PageHero({
           />
         </div>
       </div>
-      <div className="container relative z-10 max-w-8xl mx-auto px-5 2xl:px-0 py-10 sm:py-16 text-white">
+      <div className="container relative z-10 max-w-8xl mx-auto px-5 2xl:px-0 py-8 sm:py-12 text-white">
         {backLink && (
           <Link
             href={backLink.href}
