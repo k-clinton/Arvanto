@@ -47,7 +47,7 @@ export function VideoBanner() {
   }, [shouldLoadVideo]);
 
   return (
-    <section ref={sectionRef} className="py-12 bg-page dark:bg-page-dark">
+    <section ref={sectionRef} className="py-8 sm:py-12 bg-page dark:bg-page-dark">
       <div className="w-full">
         <div className="relative flex h-[560px] items-center justify-center overflow-hidden bg-gradient-to-br from-dark via-[#123a52] to-skyblue sm:h-[calc(56.25vw_-_min(12rem,_15vw))]">
           <video
