@@ -6,7 +6,7 @@ import { PageHero } from "@/components/common/PageHero";
 
 export default function InsightsPage() {
   return (
-    <div className="pb-16 bg-page dark:bg-page-dark text-dark dark:text-white">
+    <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="Arvanto Research & Briefings"
         title="Insights & Thought Leadership"
@@ -20,7 +20,7 @@ export default function InsightsPage() {
       />
 
       {/* Grid of Insights */}
-      <div className="container max-w-8xl mx-auto px-4 sm:px-5 2xl:px-0 py-4 sm:py-8">
+      <div className="container max-w-8xl mx-auto px-4 sm:px-5 2xl:px-0 py-8 sm:py-12">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-12">
           {INSIGHTS.map((blog) => (
             <div key={blog.id} className="w-full">
