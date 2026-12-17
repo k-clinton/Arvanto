@@ -204,37 +204,35 @@ export default function AboutPage() {
                 Meet the team.
               </h2>
             </div>
-            <p className="max-w-xl rounded-xl border border-primary/20 bg-primary/5 px-4 py-3 text-sm leading-relaxed text-dark/70 dark:text-white/70">
+            <p className="max-w-xl text-sm leading-relaxed text-dark/70 dark:text-white/70">
               Maxwell&apos;s name and founder role are confirmed. The other
               profiles and all three illustrated portraits are draft
               placeholders to replace before publishing.
             </p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid gap-12 md:grid-cols-3 md:gap-8">
             {TEAM.map((person) => (
               <article
                 key={person.name}
-                className="overflow-hidden rounded-3xl border border-dark/10 bg-white/70 dark:border-white/10 dark:bg-white/5"
+                className="flex flex-col items-center text-center"
               >
-                <div className="relative aspect-[4/3] bg-dark/5 dark:bg-white/5">
+                <div className="relative mb-6 h-40 w-40 overflow-hidden rounded-full bg-dark/5 ring-4 ring-page dark:bg-white/5 dark:ring-page-dark sm:h-48 sm:w-48">
                   <Image
                     src={person.image}
                     alt={`Illustrated portrait of ${person.name}`}
                     fill
-                    sizes="(max-width: 768px) 100vw, 33vw"
+                    sizes="(max-width: 768px) 160px, 192px"
                     className="object-cover"
                   />
                 </div>
-                <div className="p-6 sm:p-7">
-                  <h3 className="text-xl font-bold">{person.name}</h3>
-                  <p className="mt-1 text-sm font-semibold text-primary">
-                    {person.role}
-                  </p>
-                  <p className="mt-4 leading-relaxed text-dark/70 dark:text-white/70">
-                    {person.bio}
-                  </p>
-                </div>
+                <h3 className="text-xl font-bold">{person.name}</h3>
+                <p className="mt-1 text-sm font-semibold text-primary">
+                  {person.role}
+                </p>
+                <p className="mt-4 max-w-sm leading-relaxed text-dark/70 dark:text-white/70">
+                  {person.bio}
+                </p>
               </article>
             ))}
           </div>
