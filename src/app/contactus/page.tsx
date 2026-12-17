@@ -13,7 +13,7 @@ export default function ContactUsPage() {
   };
 
   return (
-    <div className="pb-16 bg-page dark:bg-page-dark text-dark dark:text-white">
+    <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="Contact Arvanto"
         title="Start a Conversation."
@@ -27,7 +27,7 @@ export default function ContactUsPage() {
       />
 
       {/* Main Grid */}
-      <div className="container max-w-8xl mx-auto px-4 sm:px-5 2xl:px-0 py-4 sm:py-8">
+      <div className="container max-w-8xl mx-auto px-4 sm:px-5 2xl:px-0 py-8 sm:py-12">
         <div className="grid lg:grid-cols-12 gap-8 sm:gap-12">
           {/* Left Column Info */}
           <div className="lg:col-span-5 space-y-6 sm:space-y-8">

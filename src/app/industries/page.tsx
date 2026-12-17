@@ -6,7 +6,7 @@ import { PageHero } from "@/components/common/PageHero";
 
 export default function IndustriesPage() {
   return (
-    <div className="pb-16 bg-page dark:bg-page-dark text-dark dark:text-white">
+    <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="Priority Sectors"
         title="Industry Intelligence & Sector Focus"
@@ -20,7 +20,7 @@ export default function IndustriesPage() {
         ]}
       />
 
-      <section className="container max-w-8xl mx-auto px-5 2xl:px-0 py-12 sm:py-20">
+      <section className="container max-w-8xl mx-auto px-5 2xl:px-0 py-8 sm:py-12">
         <div className="grid gap-3 border-b border-dark/15 pb-8 dark:border-white/15 sm:grid-cols-12 sm:items-end sm:gap-8">
           <div className="sm:col-span-9">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
@@ -60,7 +60,7 @@ export default function IndustriesPage() {
           {INDUSTRIES.map((ind, index) => (
             <article
               key={ind.id}
-              className="industry-card grid gap-7 py-9 sm:py-12 md:grid-cols-12 md:items-stretch md:gap-10 lg:gap-16"
+              className="industry-card grid gap-7 py-8 sm:py-12 md:grid-cols-12 md:items-stretch md:gap-10 lg:gap-16"
             >
               <Link
                 href={`/industries/${ind.slug}`}
@@ -174,7 +174,7 @@ export default function IndustriesPage() {
       </section>
 
       <section className="container mx-auto max-w-8xl px-5 2xl:px-0">
-        <div className="pt-3 sm:pt-4">
+        <div className="pb-8 sm:pb-12">
           <div className="grid gap-3 sm:grid-cols-12 sm:gap-8">
             <div className="space-y-5 sm:col-span-9">
               <h2 className="text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">
