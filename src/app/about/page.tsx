@@ -217,7 +217,7 @@ export default function AboutPage() {
                 key={person.name}
                 className="flex flex-col items-center text-center"
               >
-                <div className="relative mb-6 h-40 w-40 overflow-hidden rounded-full bg-dark/5 ring-4 ring-page dark:bg-white/5 dark:ring-page-dark sm:h-48 sm:w-48">
+                <div className="relative mb-6 h-48 w-48 overflow-hidden rounded-full bg-dark/5 ring-4 ring-page dark:bg-white/5 dark:ring-page-dark sm:h-64 sm:w-64">
                   <Image
                     src={person.image}
                     alt={`Illustrated portrait of ${person.name}`}
