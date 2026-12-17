@@ -31,7 +31,7 @@ export function PageHero({
   children,
 }: PageHeroProps) {
   const heroRef = useRef<HTMLElement>(null);
-  const imageLayersRef = useRef<HTMLDivElement>(null);
+  const imageSceneRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
   const [visitedIndices, setVisitedIndices] = useState(() => new Set([0]));
   const activeIndexRef = useRef(0);
@@ -43,7 +43,7 @@ export function PageHero({
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
-    if (!hero || !imageLayersRef.current || prefersReducedMotion) {
+    if (!hero || !imageSceneRef.current || prefersReducedMotion) {
       return;
     }
 
@@ -53,13 +53,9 @@ export function PageHero({
     const updatePosition = () => {
       frame = undefined;
       const scrolledDistance = initialTop - hero.getBoundingClientRect().top;
-      const offset = Math.min(Math.max(scrolledDistance * 0.25, 0), 64);
-      const backgroundPosition = `center calc(50% + ${offset}px)`;
-      imageLayersRef.current
-        ?.querySelectorAll<HTMLElement>(".page-hero-image-layer")
-        .forEach((imageLayer) => {
-          imageLayer.style.backgroundPosition = backgroundPosition;
-        });
+      if (imageSceneRef.current) {
+        imageSceneRef.current.style.transform = `translate3d(0, ${scrolledDistance}px, 0)`;
+      }
     };
 
     const handleScroll = () => {
@@ -111,44 +107,51 @@ export function PageHero({
     >
       <div className="absolute inset-0 overflow-hidden bg-dark">
         <div
-          ref={imageLayersRef}
-          role={imageAlt ? "img" : undefined}
-          aria-label={imageAlt || undefined}
-          aria-hidden={imageAlt ? undefined : true}
-          className="absolute inset-0"
+          ref={imageSceneRef}
+          className="absolute inset-0 will-change-transform"
         >
-          {images.map((image, index) => {
-            const direction = index % 2 === 0 ? "left" : "right";
-            const isActive = index === activeIndex;
-            const hasBeenActive = visitedIndices.has(index);
+          <div
+            role={imageAlt ? "img" : undefined}
+            aria-label={imageAlt || undefined}
+            aria-hidden={imageAlt ? undefined : true}
+            className="absolute inset-0"
+          >
+            {images.map((image, index) => {
+              const direction = index % 2 === 0 ? "left" : "right";
+              const isActive = index === activeIndex;
+              const hasBeenActive = visitedIndices.has(index);
 
-            return (
-              <div
-                key={`${image}-${index}`}
-                className={`page-hero-image-layer absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out ${
-                  hasBeenActive
-                    ? `hero-image-pan-${direction}`
-                    : `hero-image-pan-start-${direction}`
-                } ${
-                  isActive
-                    ? `opacity-100 hero-image-ken-burns-${direction}`
-                    : "opacity-0"
-                }`}
-                style={{
-                  backgroundImage: `url("${image}")`,
-                  backgroundPosition: "center center",
-                  ...(isActive
-                    ? {
-                        animationDuration: `${PAGE_HERO_SLIDE_DURATION_MS}ms`,
-                      }
-                    : {}),
-                }}
-              />
-            );
-          })}
+              return (
+                <div
+                  key={`${image}-${index}`}
+                  className={`page-hero-image-layer absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out ${
+                    hasBeenActive
+                      ? `hero-image-pan-${direction}`
+                      : `hero-image-pan-start-${direction}`
+                  } ${
+                    isActive
+                      ? `opacity-100 hero-image-ken-burns-${direction}`
+                      : "opacity-0"
+                  }`}
+                  style={{
+                    backgroundImage: `url("${image}")`,
+                    backgroundPosition: "center center",
+                    ...(isActive
+                      ? {
+                          animationDuration: `${PAGE_HERO_SLIDE_DURATION_MS}ms`,
+                        }
+                      : {}),
+                  }}
+                />
+              );
+            })}
+          </div>
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/20"
+          />
         </div>
       </div>
-      <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/20" />
       <div className="container relative z-10 max-w-8xl mx-auto px-5 2xl:px-0 py-10 sm:py-16 text-white">
         {backLink && (
           <Link
