@@ -38,7 +38,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
   }
 
   return (
-    <div className="pb-16 bg-page dark:bg-page-dark text-dark dark:text-white">
+    <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         backLink={{ href: "/industries", label: "All Industries" }}
         eyebrow={industry.tagline}
@@ -47,7 +47,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
         images={industry.heroImages}
       />
 
-      <div className="container max-w-8xl mx-auto px-5 2xl:px-0 py-12 sm:py-20">
+      <div className="container max-w-8xl mx-auto px-5 2xl:px-0 py-8 sm:py-12">
         <section className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 lg:self-center">
             <p className="text-xs uppercase tracking-widest text-primary font-bold mb-3">
@@ -69,7 +69,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
           </div>
         </section>
 
-        <section className="mt-14 sm:mt-20 pt-10 sm:pt-14">
+        <section className="mt-8 sm:mt-12 pt-8 sm:pt-12">
           <div className="max-w-3xl mb-8 sm:mb-10">
             <p className="text-xs uppercase tracking-widest text-primary font-bold mb-3">
               Our focus
@@ -111,7 +111,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
         </section>
 
         {industry.closingPerspective && (
-          <div className="mt-10 max-w-5xl space-y-5">
+          <div className="mt-16 sm:mt-24 max-w-5xl space-y-5">
             {industry.closingPerspective.map((paragraph) => (
               <p
                 key={paragraph}
@@ -123,7 +123,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
           </div>
         )}
 
-        <section className="mt-14 sm:mt-20 rounded-3xl bg-dark/5 dark:bg-white/5 px-6 py-10 sm:px-12 sm:py-14 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+        <section className="mt-16 sm:mt-24 rounded-3xl bg-dark/5 dark:bg-white/5 px-6 py-10 sm:px-12 sm:py-14 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
           <div className="max-w-2xl">
             <p className="text-xs uppercase tracking-widest text-primary font-bold mb-3">
               Let&apos;s talk
