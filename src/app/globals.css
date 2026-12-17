@@ -239,6 +239,14 @@
   transform: scale(1.1) translate3d(1.2%, -0.5%, 0);
 }
 
+.hero-image-pan-start-left {
+  transform: scale(1.04) translate3d(1.2%, 0, 0);
+}
+
+.hero-image-pan-start-right {
+  transform: scale(1.04) translate3d(-1.2%, 0, 0);
+}
+
 .hero-image-ken-burns-left {
   animation: hero-image-ken-burns-left 4500ms linear forwards;
 }
@@ -266,7 +274,9 @@
   }
 
   .hero-image-pan-left,
-  .hero-image-pan-right {
+  .hero-image-pan-right,
+  .hero-image-pan-start-left,
+  .hero-image-pan-start-right {
     transform: none;
     transition: none;
   }
