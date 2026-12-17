@@ -20,20 +20,22 @@ export function MethodologyFAQ() {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Sticky image on the left */}
           <div className="lg:sticky lg:top-24 lg:mx-0 mx-auto w-full self-start">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl h-[300px] sm:h-[420px] lg:h-[644px]">
+            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
               <Image
                 src={
                   activeTab === "faqs"
                     ? "/images/advisory_faq_image.jpg"
-                    : "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
+                    : "/images/arvanto_advisory_methodology.jpg"
                 }
                 alt={
                   activeTab === "faqs"
                     ? "Two professionals discussing a business question"
-                    : "Business data visualization"
+                    : "Modern office buildings viewed from below"
                 }
-                fill
-                className="object-cover rounded-2xl"
+                width={activeTab === "faqs" ? 1300 : 600}
+                height={activeTab === "faqs" ? 1470 : 751}
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="block h-auto w-full"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark/95 via-dark/40 to-transparent p-5 sm:p-10 flex flex-col justify-end">
                 <span className="text-[11px] sm:text-xs uppercase tracking-widest text-primary font-bold bg-white/10 backdrop-blur-md px-3.5 py-1 rounded-full border border-white/20 w-fit">
