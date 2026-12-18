@@ -15,25 +15,25 @@ const PILLARS = [
     icon: "ph:compass-tool-bold",
     title: "Strategy",
     description:
-      "Choose a clear direction, focus on the priorities that matter, and help people understand what comes next.",
+      "We help leadership teams define direction, prioritise the initiatives that matter most, and create shared clarity on what comes next. Our strategy consulting work focuses on resilient growth and practical market positioning.",
   },
   {
     icon: "ph:chart-line-up-bold",
     title: "Data and intelligence",
     description:
-      "Make information useful. Find the signals that answer important questions and support better decisions.",
+      "We turn complex information into decision-ready insight. Through advanced analytics and decision intelligence, we surface the signals that answer critical questions and support better choices under uncertainty.",
   },
   {
     icon: "ph:brain-bold",
     title: "AI and technology",
     description:
-      "Find practical ways for technology and AI to improve decisions, simplify work, or open up new possibilities.",
+      "We identify practical applications of AI and technology that improve decision speed, simplify processes, or open new sources of value. Our focus remains on usable systems, not experimental pilots.",
   },
   {
     icon: "ph:arrows-clockwise-bold",
     title: "Delivery",
     description:
-      "Turn decisions into clear plans, support the people doing the work, and adjust as needs change.",
+      "We convert decisions into clear plans, support the people responsible for execution, and adjust as conditions change. Transformation only creates value when it becomes part of how the organisation operates.",
   },
 ];
 
@@ -42,19 +42,19 @@ const STEPS = [
     number: "01",
     title: "Understand the challenge",
     description:
-      "We listen to the people closest to the work, learn how the organization operates, and agree on what success should look like.",
+      "We engage the people closest to the work, map how the organisation currently operates, and define what success must look like in commercial and operational terms.",
   },
   {
     number: "02",
     title: "Find the right opportunity",
     description:
-      "We bring business knowledge, data and technology together to identify where a change can make the greatest difference.",
+      "We combine business judgement, data analysis, and technology insight to identify where change will create the greatest impact and where risk can be managed.",
   },
   {
     number: "03",
     title: "Put the plan into practice",
     description:
-      "We work with your team to make the change real, keep track of progress, and learn what needs to happen next.",
+      "We work alongside your teams to implement the change, track progress against clear measures, and refine the approach as new information emerges.",
   },
 ];
 
@@ -173,9 +173,9 @@ export default function AboutPage() {
               From a hard question to real progress.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-              Every organization has its own needs. We bring a clear process,
-              then shape the work around the people, pressures, and goals in
-              front of us.
+              Every organisation faces distinct pressures and constraints. 
+              We bring a disciplined process and then adapt the work to the 
+              people, goals, and realities in front of us.
             </p>
           </div>
 
