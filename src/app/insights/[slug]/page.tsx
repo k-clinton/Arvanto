@@ -17,12 +17,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title: "Insight Not Found | Arvanto",
       description: "The requested Arvanto insight could not be found.",
+      alternates: {
+        canonical: `/insights/${slug}`,
+      },
     };
   }
 
   return {
     title: `${article.title} | Arvanto`,
     description: article.excerpt,
+    alternates: {
+      canonical: `/insights/${article.slug}`,
+    },
   };
 }
 
