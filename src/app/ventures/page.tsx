@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { PageHero } from "@/components/common/PageHero";
+
+export const metadata: Metadata = {
+  title: "Arvanto Ventures | Venture Building & Strategic Investment",
+  description:
+    "Arvanto Ventures builds enterprise technology and develops strategic investment partnerships to turn promising business opportunities into lasting value.",
+};
 
 export default function VenturesPage() {
   return (
