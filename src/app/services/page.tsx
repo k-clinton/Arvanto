@@ -29,6 +29,35 @@ export default function ServicesPage() {
         ]}
       />
 
+      <section className="relative overflow-hidden py-8 sm:py-12">
+        <div className="container relative z-10 mx-auto max-w-8xl px-5 2xl:px-0">
+          <div className="grid grid-cols-12 gap-8 lg:gap-10">
+            <div className="col-span-12 lg:col-span-4">
+              <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.24em] text-primary sm:text-sm">
+                <span className="h-px w-8 bg-primary" aria-hidden="true" />
+                Our Services
+              </p>
+              <h2 className="mt-5 max-w-[13ch] text-3xl font-medium leading-[1.12] text-dark dark:text-white sm:text-4xl lg:text-52">
+                6 Core Practices. End-to-End Execution.
+              </h2>
+            </div>
+
+            <div className="col-span-12 border-t border-black/10 pt-7 dark:border-white/10 lg:col-span-8 lg:flex lg:flex-col lg:justify-end lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
+              <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
+                Arvanto is a business advisory and consultancy firm that helps
+                organizations turn complexity into durable advantage. We
+                combine corporate strategy, artificial intelligence, data &
+                decision intelligence, risk, operating transformation, and tax
+                advisory to deliver measurable results for boards and C-suite
+                teams. Our six integrated practices provide end-to-end
+                support—from diagnosis and design through execution and
+                sustained performance.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Practices List */}
       <div className="container max-w-8xl mx-auto px-5 2xl:px-0 py-8 sm:py-12 space-y-16 sm:space-y-24">
         {CAPABILITIES.map((cap, index) => (
