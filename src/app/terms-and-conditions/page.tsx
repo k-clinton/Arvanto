@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Terms and Conditions — Arvanto",
   description:
     "Review the terms and conditions governing engagement, intellectual property, advisory deliverables, and usage of Arvanto services and digital platforms.",
+  alternates: {
+    canonical: "/terms-and-conditions",
+  },
 };
 
 export default function TermsAndConditionsPage() {
