@@ -61,7 +61,7 @@ const SERVICE_FAQS = [
 ];
 
 export function ServicesFAQ() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
     <section
