@@ -26,6 +26,9 @@ export async function generateMetadata({
   return {
     title: `${industry.name} | Arvanto`,
     description: industry.description,
+    alternates: {
+      canonical: `/industries/${industry.slug}`,
+    },
   };
 }
 
