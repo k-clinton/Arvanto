@@ -6,9 +6,9 @@ import { CAPABILITIES } from "@/data/capabilities";
 import { PageHero } from "@/components/common/PageHero";
 
 export const metadata: Metadata = {
-  title: "Business Advisory Services | Arvanto",
+  title: "Business Advisory & Consultancy Services | Arvanto",
   description:
-    "Explore Arvanto's business advisory services in strategy and growth, AI and technology, data intelligence, risk, transformation, and tax advisory.",
+    "Arvanto delivers business advisory and consultancy services across strategy & growth, AI & technology, data intelligence, risk, transformation, and tax. End-to-end execution for C-suite leaders.",
 };
 
 export default function ServicesPage() {
