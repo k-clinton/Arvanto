@@ -246,8 +246,9 @@ export default function AboutPage() {
               What are you working through?
             </h2>
             <p className="mt-4 leading-relaxed text-white/75 sm:text-lg">
-              Tell us what you are trying to change. We would be glad to hear
-              about it.
+              Tell us what you are trying to change. Whether you need focused 
+              business advisory support, strategy consulting, or hands-on transformation 
+              assistance, we are ready to discuss how Arvanto can help.
             </p>
             <Link
               href="/contactus"
