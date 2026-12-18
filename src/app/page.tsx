@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
 import { WhoWeAreSection } from "@/components/home/WhoWeAreSection";
 import { CapabilitiesSection } from "@/components/home/CapabilitiesSection";
@@ -7,6 +8,12 @@ import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { InsightsSection } from "@/components/home/InsightsSection";
 import { VideoBanner } from "@/components/home/VideoBanner";
 import { MethodologyFAQ } from "@/components/home/MethodologyFAQ";
+
+export const metadata: Metadata = {
+  title: "Arvanto | Business Advisory, Strategy & Transformation",
+  description:
+    "Arvanto combines strategy, data intelligence and practical AI to help organisations make better decisions, navigate complexity and deliver measurable business value.",
+};
 
 export default function HomePage() {
   return (
