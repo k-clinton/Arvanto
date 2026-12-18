@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Arvanto Ventures | Venture Building & Strategic Investment",
   description:
     "Arvanto Ventures builds enterprise technology and develops strategic investment partnerships to turn promising business opportunities into lasting value.",
+  alternates: {
+    canonical: "/ventures",
+  },
 };
 
 export default function VenturesPage() {
