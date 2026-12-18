@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Icon } from "@iconify/react";
 import { INSIGHTS } from "@/data/insights";
 import { PageHero } from "@/components/common/PageHero";
+
+export const metadata: Metadata = {
+  title: "Business Strategy, AI & Transformation Insights | Arvanto",
+  description:
+    "Read Arvanto insights and practical perspectives on business strategy, artificial intelligence, data intelligence, risk management, and transformation.",
+};
 
 export default function InsightsPage() {
   return (
