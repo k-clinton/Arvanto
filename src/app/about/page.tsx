@@ -238,21 +238,24 @@ export default function AboutPage() {
         </section>
 
         <section className="rounded-3xl bg-dark px-6 py-10 text-white sm:px-10 sm:py-14 md:px-14">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary sm:text-sm">
-              Start a conversation
-            </p>
-            <h2 className="mt-3 text-3xl font-bold sm:text-4xl">
-              What are you working through?
-            </h2>
-            <p className="mt-4 leading-relaxed text-white/75 sm:text-lg">
-              Tell us what you are trying to change. Whether you need focused 
-              business advisory support, strategy consulting, or hands-on transformation 
-              assistance, we are ready to discuss how Arvanto can help.
-            </p>
+          <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+            <div className="max-w-3xl">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary sm:text-sm">
+                Start a conversation
+              </p>
+              <h2 className="mt-3 text-3xl font-bold sm:text-4xl">
+                What are you working through?
+              </h2>
+              <p className="mt-4 leading-relaxed text-white/75 sm:text-lg">
+                Tell us what you are trying to change. Whether you need focused
+                business advisory support, strategy consulting, or hands-on
+                transformation assistance, we are ready to discuss how Arvanto
+                can help.
+              </p>
+            </div>
             <Link
               href="/contactus"
-              className="mt-7 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-semibold text-white transition-colors hover:bg-white hover:text-dark"
+              className="inline-flex shrink-0 items-center gap-2 self-start rounded-full bg-primary px-6 py-3 font-semibold text-white transition-colors hover:bg-white hover:text-dark md:self-center"
             >
               Talk to Arvanto
               <Icon
