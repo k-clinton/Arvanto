@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Icon } from "@iconify/react";
@@ -6,6 +7,23 @@ import { PageHero } from "@/components/common/PageHero";
 
 interface Props {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const article = INSIGHTS.find((item) => item.slug === slug);
+
+  if (!article) {
+    return {
+      title: "Insight Not Found | Arvanto",
+      description: "The requested Arvanto insight could not be found.",
+    };
+  }
+
+  return {
+    title: `${article.title} | Arvanto`,
+    description: article.excerpt,
+  };
 }
 
 export default async function InsightDetailPage({ params }: Props) {
