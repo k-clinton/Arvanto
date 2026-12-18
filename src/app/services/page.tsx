@@ -14,6 +14,56 @@ export const metadata: Metadata = {
   },
 };
 
+const SERVICE_FAQS = [
+  {
+    question: "What does a business advisory firm do?",
+    answer: (
+      <>
+        A business advisory firm partners with leadership teams to diagnose
+        challenges, design strategies, and support execution across growth,
+        operations, technology, risk, and performance. Arvanto combines
+        traditional consultancy depth with AI, data, and quantitative
+        capabilities.
+      </>
+    ),
+  },
+  {
+    question: "How is Arvanto different from traditional management consulting?",
+    answer: (
+      <>
+        We integrate strategy, artificial intelligence, data intelligence,
+        risk, transformation, and tax advisory under one roof, with a strong
+        emphasis on end-to-end execution rather than recommendations alone.
+      </>
+    ),
+  },
+  {
+    question: "Which industries do you serve?",
+    answer: (
+      <>
+        We work across multiple sectors. See our{" "}
+        <Link href="/industries" className="font-semibold text-primary hover:underline">
+          Industries
+        </Link>{" "}
+        page for current focus areas, or{" "}
+        <Link href="/contactus" className="font-semibold text-primary hover:underline">
+          contact us
+        </Link>{" "}
+        to discuss your specific context.
+      </>
+    ),
+  },
+  {
+    question: "Do you work with clients outside Kenya?",
+    answer: (
+      <>
+        Yes. While we have a base in Nairobi, we support clients through global
+        operational hubs and remote engagement models.
+      </>
+    ),
+  },
+];
+
 export default function ServicesPage() {
   return (
     <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
@@ -143,6 +193,38 @@ export default function ServicesPage() {
                 className="h-4 w-4"
               />
             </Link>
+          </div>
+        </section>
+
+        <section
+          aria-labelledby="services-faq-heading"
+          className="space-y-6"
+        >
+          <h2
+            id="services-faq-heading"
+            className="text-3xl font-bold text-dark dark:text-white sm:text-4xl"
+          >
+            Frequently Asked Questions
+          </h2>
+          <div className="flex flex-col gap-3 sm:gap-4">
+            {SERVICE_FAQS.map((faq) => (
+              <details
+                key={faq.question}
+                className="group overflow-hidden rounded-2xl border border-dark/10 bg-dark/5 dark:border-white/10 dark:bg-white/5"
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-4 text-left font-semibold text-dark marker:hidden dark:text-white sm:p-6 [&::-webkit-details-marker]:hidden">
+                  <span>{faq.question}</span>
+                  <Icon
+                    aria-hidden="true"
+                    icon="ph:caret-down-bold"
+                    className="h-4 w-4 shrink-0 text-primary transition-transform group-open:rotate-180 sm:h-5 sm:w-5"
+                  />
+                </summary>
+                <p className="border-t border-dark/5 px-4 pb-5 pt-4 text-sm leading-relaxed text-dark/70 dark:border-white/5 dark:text-white/70 sm:px-6 sm:text-base">
+                  {faq.answer}
+                </p>
+              </details>
+            ))}
           </div>
         </section>
       </div>
