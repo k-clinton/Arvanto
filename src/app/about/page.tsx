@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { PageHero } from "@/components/common/PageHero";
+
+export const metadata: Metadata = {
+  title: "About Arvanto | Business Advisory, Strategy & Transformation Consultancy",
+  description:
+    "Arvanto is a business advisory and consultancy firm combining strategy, data intelligence, and practical AI. We help organisations turn complexity into measurable value. Founded in Kenya with global reach",
+};
 
 const PILLARS = [
   {
@@ -78,7 +85,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About Arvanto"
         title="Business Advisory That Turns Complexity into Opportunity"
-        description="Arvanto is a business advisory and consultancy firm combining strategy, data intelligence, and practical AI. We help organisations turn complexity into measurable value. Founded in Kenya with global reach"
+        description="We combine rigorous strategy, advanced data intelligence, and practical AI-enabled execution. Arvanto helps organisations make sharper decisions and convert ambition into lasting results."
         images={[
           "/images/page-hero-team.jpg",
           "/images/page-hero-strategy.jpg",
@@ -100,10 +107,7 @@ export default function AboutPage() {
 
           <div className="space-y-5 md:col-span-7">
             <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-              Organizations can have ambitious plans, capable people, and
-              plenty of data, yet still struggle to turn priorities into
-              results. Often, the pieces sit with different teams and advisers,
-              leaving leaders to join them up.
+              Many organisations have ambitious plans, capable people, and abundant data, yet still struggle to turn priorities into results. Strategy sits in one place, data in another, and technology initiatives move on separate tracks. Leaders are left to connect the pieces themselves.
             </p>
             <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
               Arvanto was founded by Maxwell Bolton to bring those pieces
