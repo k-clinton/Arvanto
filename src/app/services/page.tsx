@@ -115,6 +115,36 @@ export default function ServicesPage() {
             </div>
           </div>
         ))}
+
+        <section
+          aria-labelledby="services-contact-heading"
+          className="rounded-3xl bg-dark px-6 py-10 text-white sm:px-10 sm:py-14 md:px-14"
+        >
+          <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+            <div>
+              <h2
+                id="services-contact-heading"
+                className="text-3xl font-bold sm:text-4xl"
+              >
+                Ready to discuss your priorities?
+              </h2>
+              <p className="mt-4 leading-relaxed text-white/75 sm:text-lg">
+                Speak with our business advisory team today.
+              </p>
+            </div>
+            <Link
+              href="/contactus"
+              className="inline-flex shrink-0 items-center gap-2 self-start rounded-full bg-primary px-6 py-3 font-semibold text-white transition-colors hover:bg-white hover:text-dark md:self-center"
+            >
+              Get in Touch
+              <Icon
+                aria-hidden="true"
+                icon="ph:arrow-right-bold"
+                className="h-4 w-4"
+              />
+            </Link>
+          </div>
+        </section>
       </div>
     </div>
   );
