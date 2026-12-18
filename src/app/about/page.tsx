@@ -63,7 +63,7 @@ const TEAM = [
     name: "Maxwell Bolton",
     role: "Founder",
     image: "/images/team-maxwell.svg",
-    bio: "Maxwell founded Arvanto to connect strategic thinking with the work of making change happen. He believes advice matters most when people can use it to make better decisions and improve the way work gets done.",
+    bio: "Maxwell founded Arvanto to connect rigorous strategic thinking with the practical work of making change happen. He leads the firm’s business advisory and transformation practice, helping leadership teams move from ambition to executable plans that improve performance and create lasting value.",
   },
   {
     name: "Lydia Kamau",
