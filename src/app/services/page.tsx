@@ -16,8 +16,8 @@ export default function ServicesPage() {
     <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="Arvanto Capabilities"
-        title="6 Core Practices. End to End Execution."
-        description="Discover our core divisions across Strategy & Growth, AI & Technology, Data & Decision Intelligence, Risk & Performance, Operating Transformation, and Tax Advisory & Compliance."
+        title="Business Advisory & Consultancy Services"
+        description="Arvanto is a business advisory and consultancy firm that combines strategy, artificial intelligence, data intelligence, risk, and transformation to help organizations create lasting value. Our six core practices deliver end-to-end execution for boards and C-suite teams."
         images={[
           "/images/page-hero-city.jpg",
           "/images/page-hero-strategy.jpg",
