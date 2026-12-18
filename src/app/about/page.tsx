@@ -77,8 +77,8 @@ export default function AboutPage() {
     <div className="bg-page text-dark dark:bg-page-dark dark:text-white">
       <PageHero
         eyebrow="About Arvanto"
-        title="Turning Complexity into Opportunity."
-        description="We bring strategy, data and AI together with practical support, helping organizations make better decisions and create lasting value."
+        title="Business Advisory That Turns Complexity into Opportunity"
+        description="Arvanto is a business advisory and consultancy firm combining strategy, data intelligence, and practical AI. We help organisations turn complexity into measurable value. Founded in Kenya with global reach"
         images={[
           "/images/page-hero-team.jpg",
           "/images/page-hero-strategy.jpg",
