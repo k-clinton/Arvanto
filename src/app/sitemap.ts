@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { INDUSTRIES } from "@/data/industries";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://arvanto.com";
+  const baseUrl = "https://arvantoadvisory.com";
   return [
     { url: `${baseUrl}/`, lastModified: new Date() },
     { url: `${baseUrl}/about`, lastModified: new Date() },
