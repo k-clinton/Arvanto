@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://arvanto.com/sitemap.xml",
+    sitemap: "https://arvantoadvisory.com/sitemap.xml",
   };
 }
