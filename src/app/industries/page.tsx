@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { INDUSTRIES } from "@/data/industries";
 import { PageHero } from "@/components/common/PageHero";
+
+export const metadata: Metadata = {
+  title: "Industry Expertise & Sector Advisory | Arvanto",
+  description:
+    "Explore Arvanto's advisory expertise across financial services, healthcare, technology, energy, retail, the public sector, and professional services.",
+};
 
 export default function IndustriesPage() {
   return (
