@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Business Advisory & Consultancy Services | Arvanto",
   description:
     "Arvanto delivers business advisory and consultancy services across strategy & growth, AI & technology, data intelligence, risk, transformation, and tax. End-to-end execution for C-suite leaders.",
+  alternates: {
+    canonical: "/services",
+  },
 };
 
 export default function ServicesPage() {
