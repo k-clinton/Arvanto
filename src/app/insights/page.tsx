@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Business Strategy, AI & Transformation Insights | Arvanto",
   description:
     "Read Arvanto insights and practical perspectives on business strategy, artificial intelligence, data intelligence, risk management, and transformation.",
+  alternates: {
+    canonical: "/insights",
+  },
 };
 
 export default function InsightsPage() {
