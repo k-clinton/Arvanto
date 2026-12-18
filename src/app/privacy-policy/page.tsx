@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Privacy Policy — Arvanto",
   description:
     "Learn how Arvanto collects, utilizes, safeguards, and respects enterprise and individual personal data in compliance with international data privacy standards.",
+  alternates: {
+    canonical: "/privacy-policy",
+  },
 };
 
 export default function PrivacyPolicyPage() {
