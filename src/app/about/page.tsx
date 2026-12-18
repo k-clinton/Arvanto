@@ -136,9 +136,8 @@ export default function AboutPage() {
               Different strengths. One shared goal.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-              Each strength is useful on its own. Together, they help an
-              organization see what matters, choose a way forward, and make
-              change part of everyday work.
+              Each capability is valuable on its own. Combined, they enable an organisation to see 
+              what matters, choose a clear path, and make change part of everyday operations.
             </p>
           </div>
 
