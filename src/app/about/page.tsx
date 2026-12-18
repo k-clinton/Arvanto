@@ -107,18 +107,19 @@ export default function AboutPage() {
 
           <div className="space-y-5 md:col-span-7">
             <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-              Many organisations have ambitious plans, capable people, and abundant data, yet still struggle to turn priorities into results. Strategy sits in one place, data in another, and technology initiatives move on separate tracks. Leaders are left to connect the pieces themselves.
+              Many organisations have ambitious plans, capable people, and abundant data, yet still struggle to
+              turn priorities into results. Strategy sits in one place, data in another, and technology initiatives
+              move on separate tracks. Leaders are left to connect the pieces themselves.
             </p>
             <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-              Arvanto was founded by Maxwell Bolton to bring those pieces
-              together. We help leaders set a clear direction, use evidence
-              well, and find practical ways for technology and AI to help.
-              Then we stay close to the work as teams put decisions into
-              practice.
+              Arvanto was founded by Maxwell Bolton to close that gap. We provide focused business advisory 
+              and strategy consulting that helps leadership teams set clear direction, use evidence effectively, 
+              and apply technology and AI where it creates real advantage. We then stay close to the work as 
+              teams convert decisions into progress.
             </p>
             <p className="border-l-2 border-primary pl-5 text-base font-medium leading-relaxed text-dark dark:text-white sm:text-lg">
-              Good advice should not end with a report. It should help people
-              make confident choices and see progress in the work they do.
+              Good advice should not end with a report. It should equip people to make confident choices 
+              and deliver visible improvement in the work they do every day.
             </p>
           </div>
         </section>
