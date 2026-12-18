@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: "Our Advisory Approach | Arvanto Transformation Methodology",
   description:
     "Discover Arvanto's five-stage approach to business transformation: discover, diagnose, quantify, transform, and scale with measurable outcomes.",
+  alternates: {
+    canonical: "/approach",
+  },
 };
 
 export default function ApproachPage() {
