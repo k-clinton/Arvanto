@@ -8,7 +8,7 @@ import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://arvanto.com"),
+  metadataBase: new URL("https://arvantoadvisory.com"),
   title: "Arvanto — Strategy. Intelligence. Transformation.",
   description:
     "Global Business Transformation & Value Creation Consultancy combining strategy, artificial intelligence, data analytics, and quantitative intelligence.",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     title: "Arvanto — Strategy. Intelligence. Transformation.",
     description:
       "Turning complexity into opportunity. We combine strategy, technology, data, and quantitative intelligence to help organizations build resilient businesses.",
-    url: "https://arvanto.com",
+    url: "https://arvantoadvisory.com",
     type: "website",
     locale: "en_US",
     siteName: "Arvanto",

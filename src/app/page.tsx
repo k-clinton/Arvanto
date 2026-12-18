@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: "Arvanto | Business Advisory, Strategy & Transformation",
   description:
     "Arvanto combines strategy, data intelligence and practical AI to help organisations make better decisions, navigate complexity and deliver measurable business value.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function HomePage() {
