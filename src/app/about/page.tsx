@@ -69,13 +69,13 @@ const TEAM = [
     name: "Lydia Kamau",
     role: "Strategy and Transformation",
     image: "/images/team-lydia.svg",
-    bio: "Lydia helps leadership teams make complex choices clearer. She focuses on practical priorities, sound planning, and giving people a shared sense of what comes next.",
+    bio: "Lydia works with executive teams to clarify complex choices and translate strategy into actionable priorities. She specialises in operating model design, transformation planning, and building the shared understanding required for sustained execution.",
   },
   {
     name: "Noah Wekesa",
     role: "Data and AI",
     image: "/images/team-noah.svg",
-    bio: "Noah helps teams find useful patterns in their data and decide where technology can support stronger decisions or simpler ways of working.",
+    bio: "Noah helps organisations extract useful patterns from their data and identify where technology and AI can strengthen decisions or simplify work. He focuses on practical decision intelligence systems that leadership teams can trust and use",
   },
 ];
 
