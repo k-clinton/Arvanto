@@ -119,7 +119,7 @@ export default function ServicesPage() {
 
         <section
           aria-labelledby="services-contact-heading"
-          className="rounded-3xl bg-dark px-6 py-10 text-white sm:px-10 sm:py-14 md:px-14"
+          className="mx-auto w-full max-w-5xl rounded-3xl bg-dark px-6 py-10 text-white sm:px-10 sm:py-14 md:px-14"
         >
           <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
             <div>
