@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Industry Expertise & Sector Advisory | Arvanto",
   description:
     "Explore Arvanto's advisory expertise across financial services, healthcare, technology, energy, retail, the public sector, and professional services.",
+  alternates: {
+    canonical: "/industries",
+  },
 };
 
 export default function IndustriesPage() {
