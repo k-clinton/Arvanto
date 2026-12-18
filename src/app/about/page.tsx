@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: "About Arvanto | Business Advisory, Strategy & Transformation Consultancy",
   description:
     "Arvanto is a business advisory and consultancy firm combining strategy, data intelligence, and practical AI. We help organisations turn complexity into measurable value. Founded in Kenya with global reach",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 const PILLARS = [
