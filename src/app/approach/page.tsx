@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { METHODOLOGY_STEPS } from "@/data/methodology";
 import { PageHero } from "@/components/common/PageHero";
+
+export const metadata: Metadata = {
+  title: "Our Advisory Approach | Arvanto Transformation Methodology",
+  description:
+    "Discover Arvanto's five-stage approach to business transformation: discover, diagnose, quantify, transform, and scale with measurable outcomes.",
+};
 
 export default function ApproachPage() {
   return (
