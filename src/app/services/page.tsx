@@ -7,17 +7,46 @@ import { PageHero } from "@/components/common/PageHero";
 import { ServicesFAQ } from "@/components/services/ServicesFAQ";
 
 export const metadata: Metadata = {
-  title: "Business Advisory & Consultancy Services | Arvanto",
+  title: "Business Advisory, AI & Strategy Consulting | Arvanto",
   description:
-    "Arvanto delivers business advisory and consultancy services across strategy & growth, AI & technology, data intelligence, risk, transformation, and tax. End-to-end execution for C-suite leaders.",
+    "Business consultancy in Kenya and East Africa across corporate strategy, AI consulting, data and decision intelligence, quantitative risk, digital transformation and tax advisory.",
   alternates: {
     canonical: "/services",
   },
 };
 
+const servicesStructuredData = {
+  "@context": "https://schema.org",
+  "@graph": CAPABILITIES.map((capability) => ({
+    "@type": "Service",
+    "@id": `https://arvantoadvisory.com/services#${capability.slug}`,
+    name: capability.title,
+    serviceType: capability.title,
+    description: capability.detailedDescription,
+    provider: {
+      "@id": "https://arvantoadvisory.com/#organization",
+    },
+    areaServed: [
+      { "@type": "Country", name: "Kenya" },
+      { "@type": "Place", name: "East Africa" },
+      { "@type": "Place", name: "Global markets" },
+    ],
+    url: `https://arvantoadvisory.com/services#${capability.slug}`,
+  })),
+};
+
 export default function ServicesPage() {
   return (
     <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(servicesStructuredData).replace(
+            /</g,
+            "\\u003c",
+          ),
+        }}
+      />
       <PageHero
         eyebrow="Arvanto Capabilities"
         title="Business Advisory & Consultancy Services"
@@ -45,14 +74,13 @@ export default function ServicesPage() {
 
             <div className="col-span-12 border-t border-black/10 pt-7 dark:border-white/10 lg:col-span-8 lg:flex lg:flex-col lg:justify-end lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
               <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-                Arvanto is a business advisory and consultancy firm that helps
-                organizations turn complexity into durable advantage. We
-                combine corporate strategy, artificial intelligence, data &
-                decision intelligence, risk, operating transformation, and tax
-                advisory to deliver measurable results for boards and C-suite
-                teams. Our six integrated practices provide end-to-end
-                support—from diagnosis and design through execution and
-                sustained performance.
+                Arvanto is a business advisory and management consultancy
+                serving organizations in Kenya, East Africa, and global
+                markets. We combine corporate strategy and strategy consulting
+                with AI consulting and AI strategy, data and decision
+                intelligence, quantitative risk, digital transformation, and
+                value creation advisory. Our six practices support boards and
+                executive teams from diagnosis through sustained execution.
               </p>
             </div>
           </div>
