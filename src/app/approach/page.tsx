@@ -127,25 +127,19 @@ export default function ApproachPage() {
             </p>
           </div>
 
-          <div className="space-y-4 sm:space-y-5">
-            {METHODOLOGY_STEPS.map((step, index) => (
+          <div className="border-t border-dark/15 dark:border-white/15">
+            {METHODOLOGY_STEPS.map((step) => (
               <article
                 key={step.step}
-                className="relative grid gap-6 overflow-hidden rounded-3xl border border-dark/10 bg-white/70 p-6 transition-colors dark:border-white/10 dark:bg-white/[0.04] sm:p-8 md:grid-cols-12 md:gap-8 md:p-10"
+                className="grid gap-5 border-b border-dark/15 py-7 dark:border-white/15 sm:py-8 md:grid-cols-12 md:gap-8 md:py-10"
               >
-                {index < METHODOLOGY_STEPS.length - 1 && (
-                  <span
-                    aria-hidden="true"
-                    className="absolute bottom-0 left-[4.25rem] top-[5.5rem] hidden w-px bg-primary/20 md:block"
-                  />
-                )}
-                <div className="relative z-10 flex items-start gap-5 md:col-span-4 md:gap-6">
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-primary/30 bg-page text-sm font-bold text-primary dark:bg-page-dark sm:h-14 sm:w-14">
+                <div className="flex items-start gap-4 md:col-span-3 md:gap-5">
+                  <span className="text-3xl font-semibold leading-none text-primary sm:text-4xl">
                     {step.step}
                   </span>
-                  <div className="pt-1">
+                  <div>
                     <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">
-                      Stage {step.step}
+                      Stage
                     </p>
                     <h3 className="mt-1 text-2xl font-bold sm:text-3xl">
                       {step.title}
@@ -156,30 +150,31 @@ export default function ApproachPage() {
                   </div>
                 </div>
 
-                <div className="space-y-5 md:col-span-8">
+                <div className="md:col-span-4">
                   <p className="max-w-3xl leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
                     {step.description}
                   </p>
-                  <div className="border-t border-dark/10 pt-4 dark:border-white/10">
-                    <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.18em] text-dark/50 dark:text-white/50">
-                      What this stage produces
-                    </p>
-                    <ul className="grid gap-x-6 gap-y-3 sm:grid-cols-2">
-                      {step.keyOutputs.map((output) => (
-                        <li
-                          key={output}
-                          className="flex items-start gap-2.5 text-sm leading-relaxed text-dark/80 dark:text-white/80"
-                        >
-                          <Icon
-                            aria-hidden="true"
-                            icon="ph:check-circle-bold"
-                            className="mt-0.5 h-4 w-4 shrink-0 text-primary"
-                          />
-                          {output}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                </div>
+
+                <div className="md:col-span-5">
+                  <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.18em] text-dark/50 dark:text-white/50">
+                    What this stage produces
+                  </p>
+                  <ul className="grid gap-y-2.5">
+                    {step.keyOutputs.map((output) => (
+                      <li
+                        key={output}
+                        className="flex items-start gap-2.5 text-sm leading-relaxed text-dark/80 dark:text-white/80"
+                      >
+                        <Icon
+                          aria-hidden="true"
+                          icon="ph:check-bold"
+                          className="mt-1 h-3.5 w-3.5 shrink-0 text-primary"
+                        />
+                        {output}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </article>
             ))}
