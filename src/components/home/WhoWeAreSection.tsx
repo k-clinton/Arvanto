@@ -15,15 +15,25 @@ export function WhoWeAreSection() {
 
           <div className="col-span-12 border-t border-black/10 pt-7 dark:border-white/10 lg:col-span-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
             <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-              Arvanto is a global business transformation and value creation advisory founded in Africa. We work with boards and executive teams who need more than traditional, organisations that require rigorous strategy, advanced data and AI capabilities, and disciplined execution under one roof.
+              Arvanto is a business advisory and value creation consultancy
+              founded in Nairobi, Kenya, serving organisations across East
+              Africa and international markets. We help boards and executive
+              teams connect corporate strategy with data, AI, and disciplined
+              business transformation.
             </p>
 
             <p className="mt-5 text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
-              What sets us apart is the integration of three strengths rarely found together: deep strategic advisory, quantitative and AI-enabled intelligence, and hands-on transformation support. We do not stop at recommendations. We help clients turn ambition into measurable performance improvement, with a clear focus on lasting results.
+              Our strategy consulting, AI strategy and implementation, data
+              and decision intelligence, quantitative risk, and hands-on
+              transformation support work together to create lasting value. We
+              do not stop at recommendations; we help clients turn ambition
+              into measurable performance improvement.
             </p>
 
             <p className="mt-5 border-l-2 border-primary pl-5 text-base font-medium leading-relaxed text-dark dark:text-white sm:text-lg">
-              Rooted in Nairobi and operating across Africa, the Middle East, and international markets, we bring global standards with contextual intelligence.
+              Rooted in Nairobi, we bring global standards and contextual
+              intelligence to organisations across Kenya, East Africa, and
+              international markets.
             </p>
           </div>
         </div>
