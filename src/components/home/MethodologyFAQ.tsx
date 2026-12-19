@@ -25,7 +25,7 @@ export function MethodologyFAQ() {
                 src="/images/arvanto_advisory_methodology.jpg"
                 alt="Modern office buildings viewed from below"
                 width={600}
-                height={731}
+                height={711}
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 aria-hidden={activeTab !== "methodology"}
                 className={`col-start-1 row-start-1 block h-auto w-full object-cover transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${
