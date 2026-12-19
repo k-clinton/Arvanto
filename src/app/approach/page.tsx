@@ -48,30 +48,6 @@ export default function ApproachPage() {
           "/images/page-hero-team.jpg",
         ]}
       >
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-          <Link
-            href="#methodology"
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 font-semibold text-white transition-colors hover:bg-white hover:text-dark"
-          >
-            Explore the five stages
-            <Icon
-              aria-hidden="true"
-              icon="ph:arrow-down-bold"
-              className="h-4 w-4"
-            />
-          </Link>
-          <Link
-            href="/contactus"
-            className="inline-flex items-center justify-center gap-2 rounded-full border border-white/40 px-6 py-3 font-semibold text-white transition-colors hover:bg-white hover:text-dark"
-          >
-            Talk through a challenge
-            <Icon
-              aria-hidden="true"
-              icon="ph:arrow-up-right-bold"
-              className="h-4 w-4"
-            />
-          </Link>
-        </div>
       </PageHero>
 
       <main className="container mx-auto max-w-8xl space-y-20 px-5 py-14 sm:space-y-28 sm:py-20 2xl:px-0">
