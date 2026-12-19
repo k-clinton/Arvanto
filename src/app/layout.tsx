@@ -3,7 +3,6 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MainContent } from "@/components/layout/MainContent";
-import { RouteLoadingOverlay } from "@/components/layout/RouteLoadingOverlay";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 
@@ -72,7 +71,6 @@ export default function RootLayout({
       <body className="bg-page dark:bg-page-dark text-dark dark:text-white antialiased transition-colors duration-300">
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem={true}>
           <Header />
-          <RouteLoadingOverlay />
           <MainContent>{children}</MainContent>
           <Footer />
           <ScrollToTop />
