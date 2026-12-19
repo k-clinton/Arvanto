@@ -6,9 +6,9 @@ import { INDUSTRIES } from "@/data/industries";
 import { PageHero } from "@/components/common/PageHero";
 
 export const metadata: Metadata = {
-  title: "Industry Expertise & Sector Advisory | Arvanto",
+  title: "Industry Consulting in Kenya & East Africa | Arvanto",
   description:
-    "Explore Arvanto's advisory expertise across financial services, healthcare, technology, energy, retail, the public sector, and professional services.",
+    "Industry-focused business advisory and management consulting in Kenya and East Africa, with strategy, AI, digital transformation and risk expertise across seven sectors.",
   alternates: {
     canonical: "/industries",
   },
@@ -80,7 +80,7 @@ export default function IndustriesPage() {
               >
                 <Image
                   src={ind.image}
-                  alt=""
+                  alt={`${ind.name} business advisory`}
                   fill
                   sizes="(max-width: 768px) 100vw, 42vw"
                   className="industry-image object-cover transition-transform duration-700 ease-out"
