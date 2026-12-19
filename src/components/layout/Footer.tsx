@@ -4,8 +4,6 @@ import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { INDUSTRIES } from "@/data/industries";
 
-const INDUSTRY_COLUMN_SPLIT = Math.floor(INDUSTRIES.length / 2);
-
 export function Footer() {
   return (
     <footer className="relative z-10 bg-dark" data-scroll-to-top-contrast="">
@@ -123,28 +121,22 @@ export function Footer() {
             <div className="md:col-span-5 sm:col-span-6 col-span-12 xl:col-span-3">
               <div className="flex flex-col gap-3 sm:gap-4">
                 <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Industries</p>
-                <Link
-                  className="w-fit text-white/40 text-xs sm:text-sm hover:text-white transition"
-                  href="/industries"
-                >
-                  All Industries
-                </Link>
-                <div className="grid grid-cols-2 gap-x-4">
-                  {[INDUSTRIES.slice(0, INDUSTRY_COLUMN_SPLIT), INDUSTRIES.slice(INDUSTRY_COLUMN_SPLIT)].map(
-                    (industries) => (
-                      <div key={industries[0]?.slug} className="flex flex-col gap-3 sm:gap-4">
-                        {industries.map((industry) => (
-                          <Link
-                            key={industry.slug}
-                            className="whitespace-nowrap text-white/40 text-xs sm:text-sm xl:text-xs hover:text-white transition"
-                            href={`/industries/${industry.slug}`}
-                          >
-                            {industry.name}
-                          </Link>
-                        ))}
-                      </div>
-                    ),
-                  )}
+                <div className="grid grid-cols-2 gap-x-4 gap-y-3 sm:gap-y-4">
+                  <Link
+                    className="whitespace-nowrap text-white/40 text-xs sm:text-sm hover:text-white transition"
+                    href="/industries"
+                  >
+                    All Industries
+                  </Link>
+                  {INDUSTRIES.map((industry) => (
+                    <Link
+                      key={industry.slug}
+                      className="whitespace-nowrap text-white/40 text-xs sm:text-sm hover:text-white transition"
+                      href={`/industries/${industry.slug}`}
+                    >
+                      {industry.name}
+                    </Link>
+                  ))}
                 </div>
               </div>
             </div>
