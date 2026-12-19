@@ -103,7 +103,7 @@ export function PageHero({
   return (
     <section
       ref={heroRef}
-      className="relative -mt-[102px] min-h-[340px] pt-[102px] sm:-mt-[124px] sm:min-h-[420px] sm:pt-[124px] lg:-mt-[126px] lg:pt-[126px] flex items-end overflow-hidden"
+      className="relative -mt-[94px] min-h-[340px] pt-[94px] sm:-mt-[112px] sm:min-h-[420px] sm:pt-[112px] lg:-mt-[118px] lg:pt-[118px] flex items-end overflow-hidden"
     >
       <div className="absolute inset-0 overflow-hidden bg-dark">
         <div
