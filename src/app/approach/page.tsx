@@ -5,9 +5,9 @@ import { METHODOLOGY_STEPS } from "@/data/methodology";
 import { PageHero } from "@/components/common/PageHero";
 
 export const metadata: Metadata = {
-  title: "Our Advisory Approach | Arvanto Transformation Methodology",
+  title: "Business Transformation & Strategy Consulting | Arvanto",
   description:
-    "Discover Arvanto's five-stage approach to business transformation: discover, diagnose, quantify, transform, and scale with measurable outcomes.",
+    "See how Arvanto combines strategy consulting, data intelligence and practical execution in a five-stage business transformation methodology built around measurable outcomes.",
   alternates: {
     canonical: "/approach",
   },
