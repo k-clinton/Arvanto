@@ -24,8 +24,8 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${industry.name} | Arvanto`,
-    description: industry.description,
+    title: `${industry.name} Consulting | Arvanto`,
+    description: `${industry.name} consulting from Arvanto: business advisory, strategy and transformation support in Kenya and East Africa.`,
     alternates: {
       canonical: `/industries/${industry.slug}`,
     },
