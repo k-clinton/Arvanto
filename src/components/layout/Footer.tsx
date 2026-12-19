@@ -4,6 +4,23 @@ import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { INDUSTRIES } from "@/data/industries";
 
+const FOOTER_INDUSTRIES = [...INDUSTRIES];
+const financialServicesIndex = FOOTER_INDUSTRIES.findIndex(
+  (industry) => industry.slug === "financial-services",
+);
+const publicSectorIndex = FOOTER_INDUSTRIES.findIndex(
+  (industry) => industry.slug === "public-sector",
+);
+
+if (financialServicesIndex === -1 || publicSectorIndex === -1) {
+  throw new Error("Footer industry listings are missing a required sector.");
+}
+
+[FOOTER_INDUSTRIES[financialServicesIndex], FOOTER_INDUSTRIES[publicSectorIndex]] = [
+  FOOTER_INDUSTRIES[publicSectorIndex],
+  FOOTER_INDUSTRIES[financialServicesIndex],
+];
+
 export function Footer() {
   return (
     <footer className="relative z-10 bg-dark" data-scroll-to-top-contrast="">
@@ -128,7 +145,7 @@ export function Footer() {
                   >
                     All Industries
                   </Link>
-                  {INDUSTRIES.map((industry) => (
+                  {FOOTER_INDUSTRIES.map((industry) => (
                     <Link
                       key={industry.slug}
                       className="odd:-translate-x-5 whitespace-nowrap text-white/40 text-xs sm:text-sm hover:text-white transition"
