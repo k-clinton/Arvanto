@@ -11,7 +11,7 @@ export function AdvisorySpotlight() {
           <div className="relative rounded-2xl overflow-hidden shadow-2xl h-[300px] sm:h-[420px] lg:h-[540px]">
             <Image
               src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80"
-              alt="Arvanto Advisory Transformation"
+              alt="Arvanto Business Advisory Transformation"
               width={680}
               height={530}
               className="rounded-2xl w-full h-full object-cover"
