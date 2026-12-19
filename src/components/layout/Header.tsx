@@ -49,20 +49,30 @@ export function Header() {
               —
             </span>
             <span className="hidden truncate text-white/70 sm:inline">
-              Strategy. Intelligence. Transformation.
+              For all your business endeavors
             </span>
           </div>
-          <a
-            href="mailto:contact@arvanto.com"
-            className="inline-flex shrink-0 items-center gap-1.5 text-[10px] text-white/80 transition-colors hover:text-white sm:text-xs"
-          >
-            <Icon
-              aria-hidden="true"
-              icon="ph:envelope-simple-bold"
-              className="h-3.5 w-3.5"
-            />
-            <span>contact@arvanto.com</span>
-          </a>
+          <div className="flex shrink-0 items-center gap-3 text-[10px] text-white/80 sm:gap-6 sm:text-xs">
+            <div className="hidden items-center gap-1.5 sm:flex">
+              <Icon
+                aria-hidden="true"
+                icon="ph:globe-bold"
+                className="h-3.5 w-3.5"
+              />
+              <span>Mon - Fri : 8:00 - 16:00</span>
+            </div>
+            <a
+              href="mailto:contact@arvanto.com"
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-white"
+            >
+              <Icon
+                aria-hidden="true"
+                icon="ph:envelope-simple-bold"
+                className="h-3.5 w-3.5"
+              />
+              <span>contact@arvanto.com</span>
+            </a>
+          </div>
         </div>
       </div>
 
