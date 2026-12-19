@@ -108,19 +108,17 @@ export default function ApproachPage() {
           aria-labelledby="methodology-heading"
           className="scroll-mt-28"
         >
-          <div className="mb-10 grid gap-5 md:grid-cols-12 md:items-end md:gap-10">
-            <div className="md:col-span-7">
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary sm:text-sm">
-                Our methodology
-              </p>
-              <h2
-                id="methodology-heading"
-                className="mt-3 text-3xl font-bold leading-tight sm:text-4xl"
-              >
-                Five stages. One line of sight to value.
-              </h2>
-            </div>
-            <p className="text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg md:col-span-5">
+          <div className="mb-10 max-w-3xl">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary sm:text-sm">
+              Our methodology
+            </p>
+            <h2
+              id="methodology-heading"
+              className="mt-3 text-3xl font-bold leading-tight sm:text-4xl"
+            >
+              Five stages. One line of sight to value.
+            </h2>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-dark/70 dark:text-white/70 sm:text-lg">
               Each stage answers a different question, creates a tangible
               output, and informs what comes next. The work is tailored to
               your priorities rather than a one-size-fits-all playbook.
