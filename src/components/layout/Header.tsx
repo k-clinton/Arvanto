@@ -36,13 +36,43 @@ export function Header() {
 
   return (
     <>
+      <div className="fixed inset-x-0 top-0 z-50 h-8 border-b border-white/10 bg-dark/65 text-white backdrop-blur-md sm:h-9">
+        <div className="container mx-auto flex h-full max-w-8xl items-center justify-between gap-4 px-4 sm:px-6 2xl:px-0">
+          <div className="flex min-w-0 items-center gap-2 text-[10px] sm:text-xs">
+            <ArvantoLogoMark
+              variant="current"
+              size={14}
+              className="h-3.5 w-3.5 shrink-0 text-white"
+            />
+            <span className="shrink-0 font-semibold tracking-wide">Arvanto</span>
+            <span aria-hidden="true" className="hidden text-white/40 sm:inline">
+              —
+            </span>
+            <span className="hidden truncate text-white/70 sm:inline">
+              Strategy. Intelligence. Transformation.
+            </span>
+          </div>
+          <a
+            href="mailto:contact@arvanto.com"
+            className="inline-flex shrink-0 items-center gap-1.5 text-[10px] text-white/80 transition-colors hover:text-white sm:text-xs"
+          >
+            <Icon
+              aria-hidden="true"
+              icon="ph:envelope-simple-bold"
+              className="h-3.5 w-3.5"
+            />
+            <span>contact@arvanto.com</span>
+          </a>
+        </div>
+      </div>
+
       <header
         className={`
           fixed z-50
-          top-2.5 left-3 right-3
-          sm:top-[18px] sm:left-12 sm:right-12
+          top-10 left-3 right-3
+          sm:top-12 sm:left-12 sm:right-12
           md:left-24 md:right-24
-          lg:top-[22px] lg:left-48 lg:right-48
+          lg:top-[44px] lg:left-48 lg:right-48
           xl:left-[260px] xl:right-[260px]
           rounded-full
           transition-all duration-500 ease-in-out
@@ -79,7 +109,7 @@ export function Header() {
 
             {/* Phone — desktop only */}
             <a
-              href="tel:+254700000000"
+              href="tel:+254743057056"
               className={`hidden xl:flex items-center gap-1.5 text-sm font-medium transition-colors duration-500 ${
                 useDarkContent
                   ? "text-dark/70 dark:text-white/70 hover:text-primary"
