@@ -18,8 +18,8 @@ export default function ApproachPage() {
     <div className="bg-page dark:bg-page-dark text-dark dark:text-white">
       <PageHero
         eyebrow="Arvanto Methodology"
-        title="Discover → Diagnose → Quantify → Transform → Scale"
-        description="Our disciplined 5-stage transformation framework bridges high level executive strategy with quantitative proof and automated execution."
+        title="A disciplined 5-stage approach to business transformation"
+        description="We turn complexity into clarity through a rigorous advisory process that combines strategic insight, quantitative proof, and disciplined execution. Designed for leadership teams who need measurable results, not just recommendations."
         images={[
           "/images/page-hero-strategy.jpg",
           "/images/page-hero-technology.jpg",
