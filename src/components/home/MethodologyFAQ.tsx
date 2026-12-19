@@ -133,7 +133,7 @@ export function MethodologyFAQ() {
                       return (
                         <div
                           key={step.step}
-                          className="rounded-2xl border border-dark/10 dark:border-white/10 overflow-hidden bg-dark/5 dark:bg-white/5 transition"
+                          className="shrink-0 rounded-2xl border border-dark/10 dark:border-white/10 overflow-hidden bg-dark/5 dark:bg-white/5 transition"
                         >
                           <button
                             onClick={() => toggleAccordion(idx)}
@@ -192,7 +192,7 @@ export function MethodologyFAQ() {
                       return (
                         <article
                           key={faq.id}
-                          className="rounded-2xl border border-dark/10 dark:border-white/10 overflow-hidden bg-dark/5 dark:bg-white/5 transition"
+                          className="shrink-0 rounded-2xl border border-dark/10 dark:border-white/10 overflow-hidden bg-dark/5 dark:bg-white/5 transition"
                         >
                           <button
                             onClick={() => toggleAccordion(idx)}
