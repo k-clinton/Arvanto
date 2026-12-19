@@ -5,9 +5,9 @@ import { Icon } from "@iconify/react";
 import { PageHero } from "@/components/common/PageHero";
 
 export const metadata: Metadata = {
-  title: "About Arvanto | Business Advisory, Strategy & Transformation Consultancy",
+  title: "About Arvanto | Business Advisory & Value Creation",
   description:
-    "Arvanto is a business advisory and consultancy firm combining strategy, data intelligence, and practical AI. We help organisations turn complexity into measurable value. Founded in Kenya with global reach",
+    "Learn how Arvanto combines corporate strategy, AI, data and business transformation to deliver value creation advisory in Kenya, East Africa and global markets.",
   alternates: {
     canonical: "/about",
   },
