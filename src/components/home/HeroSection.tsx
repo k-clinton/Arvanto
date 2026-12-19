@@ -14,7 +14,7 @@ const HERO_SLIDES = [
     headline: "A global business transformation",
     highlight: "and value creation advisory.",
     description:
-      "Arvanto is a global business transformation and value creation advisory that combines rigorous strategy, advanced data intelligence, and practical AI-enabled execution. We help organisations navigate complexity, make sharper decisions, and turn ambition into measurable, lasting results.",
+      "Arvanto is a business advisory and value creation consultancy in Kenya, serving organisations across East Africa and global markets. We combine corporate strategy, AI consulting, data intelligence, and hands-on business transformation to deliver measurable results.",
   },
   {
     image: "/images/home-hero-2.jpg",
