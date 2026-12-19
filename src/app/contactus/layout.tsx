@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Arvanto | Business Advisory & Consultancy",
+  title: "Contact Arvanto | Business Advisory in Kenya",
   description:
-    "Contact Arvanto to discuss your business strategy, AI, data intelligence, risk, or transformation priorities with our advisory team.",
+    "Talk with Arvanto's Nairobi-based advisory team about strategy consulting, AI, data intelligence, quantitative risk and business transformation in Kenya and East Africa.",
   alternates: {
     canonical: "/contactus",
   },
