@@ -117,7 +117,7 @@ export function MethodologyFAQ() {
                 <Icon icon="ph:question-bold" className="text-xl sm:text-2xl text-primary" />
                 {activeTab === "methodology" ? "Our Approach" : "Frequently Asked Questions"}
               </p>
-              <h2 className="text-3xl sm:text-40 lg:text-52 leading-[1.2] font-medium text-dark dark:text-white mt-2 mb-3 sm:mb-4">
+              <h2 className="text-xl sm:text-2xl lg:text-3xl leading-[1.2] font-medium text-dark dark:text-white mt-2 mb-3 sm:mb-4">
                 {activeTab === "methodology"
                   ? "How Arvanto delivers transformational value"
                   : "Everything about Arvanto advisory"}
