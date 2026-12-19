@@ -129,7 +129,13 @@ export function MethodologyFAQ() {
               </p>
 
               {/* Accordion List */}
-              <div className="flex flex-col gap-3 sm:gap-4 lg:max-h-[644px] lg:overflow-y-auto lg:pr-2">
+              <div
+                className={`flex flex-col gap-3 sm:gap-4 ${
+                  activeTab === "methodology"
+                    ? "lg:max-h-[644px] lg:overflow-y-auto lg:pr-2"
+                    : ""
+                }`}
+              >
                 {activeTab === "methodology"
                   ? METHODOLOGY_STEPS.map((step, idx) => {
                       const isOpen = openIndex === idx;
@@ -190,49 +196,21 @@ export function MethodologyFAQ() {
                         </div>
                       );
                     })
-                  : FAQS.map((faq, idx) => {
-                      const isOpen = openIndex === idx;
-                      const panelId = `faq-panel-${faq.id}`;
-
-                      return (
-                        <div
-                          key={faq.id}
-                          className="rounded-2xl border border-dark/10 dark:border-white/10 overflow-hidden bg-dark/5 dark:bg-white/5 transition"
-                        >
-                          <button
-                            onClick={() => toggleAccordion(idx)}
-                            aria-expanded={isOpen}
-                            aria-controls={panelId}
-                            className="w-full p-4 sm:p-6 text-left flex items-center justify-between gap-3 font-semibold text-dark dark:text-white text-base sm:text-lg cursor-pointer"
-                          >
-                            <span>{faq.question}</span>
-                            <Icon
-                              icon="ph:caret-down-bold"
-                              className={`w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-700 ease-in-out shrink-0 motion-reduce:transition-none ${
-                                isOpen ? "rotate-180 text-primary" : ""
-                              }`}
-                            />
-                          </button>
-                          <div
-                            id={panelId}
-                            aria-hidden={!isOpen}
-                            className={`grid transition-[grid-template-rows] duration-700 ease-in-out motion-reduce:transition-none ${
-                              isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
-                            }`}
-                          >
-                            <div className="min-h-0 overflow-hidden">
-                              <div
-                                className={`px-4 sm:px-6 pb-5 sm:pb-6 pt-0 text-dark/70 dark:text-white/70 text-sm sm:text-base border-t border-dark/5 dark:border-white/5 mt-1 transition-opacity duration-500 ease-in-out motion-reduce:transition-none ${
-                                  isOpen ? "opacity-100" : "opacity-0"
-                                }`}
-                              >
-                                <p className="mt-3 leading-relaxed">{faq.answer}</p>
-                              </div>
-                            </div>
-                          </div>
+                  : FAQS.map((faq) => (
+                      <article
+                        key={faq.id}
+                        className="rounded-2xl border border-dark/10 dark:border-white/10 bg-dark/5 dark:bg-white/5"
+                      >
+                        <div className="p-4 sm:p-6">
+                          <h3 className="text-base font-semibold text-dark dark:text-white sm:text-lg">
+                            {faq.question}
+                          </h3>
+                          <p className="mt-3 border-t border-dark/5 pt-3 text-sm leading-relaxed text-dark/70 dark:border-white/5 dark:text-white/70 sm:text-base">
+                            {faq.answer}
+                          </p>
                         </div>
-                      );
-                    })}
+                      </article>
+                    ))}
               </div>
             </div>
           </div>
