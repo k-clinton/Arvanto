@@ -79,10 +79,10 @@ export function Header() {
       <header
         className={`
           fixed z-50
-          top-10 left-3 right-3
-          sm:top-12 sm:left-12 sm:right-12
+          top-8 left-3 right-3
+          sm:top-9 sm:left-12 sm:right-12
           md:left-24 md:right-24
-          lg:top-[44px] lg:left-48 lg:right-48
+          lg:top-9 lg:left-48 lg:right-48
           xl:left-[260px] xl:right-[260px]
           rounded-full
           transition-all duration-500 ease-in-out
