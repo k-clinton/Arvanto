@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { Icon } from "@iconify/react";
-import { INDUSTRIES } from "@/data/industries";
 
 export function Footer() {
   return (
@@ -94,22 +93,12 @@ export function Footer() {
 
             <div className="md:col-span-2 sm:col-span-6 col-span-12">
               <div className="flex flex-col gap-3 sm:gap-4 w-fit">
-                <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Industries</p>
-                <div>
-                  <Link className="text-white/40 text-xs sm:text-sm hover:text-white transition" href="/industries">
-                    All Industries
-                  </Link>
-                </div>
-                {INDUSTRIES.map((industry) => (
-                  <div key={industry.slug}>
-                    <Link
-                      className="text-white/40 text-xs sm:text-sm hover:text-white transition"
-                      href={`/industries/${industry.slug}`}
-                    >
-                      {industry.name}
-                    </Link>
-                  </div>
-                ))}
+                <Link
+                  className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1 transition hover:text-primary"
+                  href="/industries"
+                >
+                  Industries
+                </Link>
               </div>
             </div>
 
