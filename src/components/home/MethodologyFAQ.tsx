@@ -124,13 +124,7 @@ export function MethodologyFAQ() {
               </h2>
               
               {/* Accordion List */}
-              <div
-                className={`flex flex-col gap-3 sm:gap-4 ${
-                  activeTab === "methodology"
-                    ? "lg:max-h-[644px] lg:overflow-y-auto lg:pr-2"
-                    : ""
-                }`}
-              >
+              <div className="flex flex-col gap-3 sm:gap-4 lg:max-h-[644px] lg:overflow-y-auto lg:pr-2">
                 {activeTab === "methodology"
                   ? METHODOLOGY_STEPS.map((step, idx) => {
                       const isOpen = openIndex === idx;
