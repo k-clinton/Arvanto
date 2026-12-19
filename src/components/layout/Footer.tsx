@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Icon } from "@iconify/react";
+import { INDUSTRIES } from "@/data/industries";
 
 export function Footer() {
   return (
@@ -48,7 +49,7 @@ export function Footer() {
         {/* Main Footer Body */}
         <div className="py-8 sm:py-12 border-b border-white/10">
           <div className="grid grid-cols-12 sm:gap-10 gap-y-8">
-            <div className="md:col-span-5 col-span-12">
+            <div className="md:col-span-12 lg:col-span-4">
               <h2 className="text-white leading-[1.2] text-2xl sm:text-3xl md:text-40 font-medium mb-6 lg:max-w-3/4">
                 Begin your path to success <br /> contact us today.
               </h2>
@@ -60,7 +61,7 @@ export function Footer() {
               </Link>
             </div>
 
-            <div className="md:col-span-3 sm:col-span-6 col-span-12">
+            <div className="md:col-span-4 sm:col-span-6 col-span-12 lg:col-span-3">
               <div className="flex flex-col gap-3 sm:gap-4 w-fit">
                 <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Capabilities</p>
                 <div>
@@ -91,18 +92,7 @@ export function Footer() {
               </div>
             </div>
 
-            <div className="md:col-span-2 sm:col-span-6 col-span-12">
-              <div className="flex flex-col gap-3 sm:gap-4 w-fit">
-                <Link
-                  className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1 transition hover:text-primary"
-                  href="/industries"
-                >
-                  Industries
-                </Link>
-              </div>
-            </div>
-
-            <div className="md:col-span-2 sm:col-span-6 col-span-12">
+            <div className="md:col-span-3 sm:col-span-6 col-span-12 lg:col-span-2">
               <div className="flex flex-col gap-3 sm:gap-4 w-fit">
                 <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Navigation</p>
                 <div>
@@ -124,6 +114,28 @@ export function Footer() {
                   <Link className="text-white/40 text-xs sm:text-sm hover:text-white transition" href="/ventures">
                     Arvanto Ventures
                   </Link>
+                </div>
+              </div>
+            </div>
+
+            <div className="md:col-span-5 sm:col-span-6 col-span-12 lg:col-span-3">
+              <div className="flex flex-col gap-3 sm:gap-4">
+                <Link
+                  className="w-fit text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1 transition hover:text-primary"
+                  href="/industries"
+                >
+                  Industries
+                </Link>
+                <div className="grid grid-cols-2 gap-x-4 gap-y-3 sm:gap-y-4">
+                  {INDUSTRIES.map((industry) => (
+                    <Link
+                      key={industry.slug}
+                      className="text-white/40 text-xs sm:text-sm hover:text-white transition"
+                      href={`/industries/${industry.slug}`}
+                    >
+                      {industry.name}
+                    </Link>
+                  ))}
                 </div>
               </div>
             </div>
