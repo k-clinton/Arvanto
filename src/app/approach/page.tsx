@@ -131,7 +131,7 @@ export default function ApproachPage() {
             {METHODOLOGY_STEPS.map((step) => (
               <article
                 key={step.step}
-                className="relative grid gap-5 border-b border-dark/15 py-7 transition-transform duration-300 ease-out hover:z-10 hover:scale-[1.02] dark:border-white/15 motion-reduce:transition-none motion-reduce:hover:scale-100 sm:py-8 md:grid-cols-12 md:gap-8 md:py-10"
+                className="relative grid gap-5 border-b border-dark/15 py-7 transition-transform duration-300 ease-out hover:z-10 hover:scale-[1.05] dark:border-white/15 motion-reduce:transition-none motion-reduce:hover:scale-100 sm:py-8 md:grid-cols-12 md:gap-8 md:py-10"
               >
                 <div className="flex items-start gap-4 md:col-span-3 md:gap-5">
                   <span className="text-3xl font-semibold leading-none text-primary sm:text-4xl">
