@@ -122,12 +122,7 @@ export function MethodologyFAQ() {
                   ? "How Arvanto delivers transformational value"
                   : "Everything about Arvanto advisory"}
               </h2>
-              <p className="text-sm sm:text-base text-dark/50 dark:text-white/50 mb-6 sm:mb-8 leading-relaxed">
-                {activeTab === "methodology"
-                  ? "We follow a clear and rigorous process that prioritises transparency, quantified impact, and sustainable execution at every stage."
-                  : "Answers about our strategy, AI, risk, transformation and business advisory services in Kenya and East Africa."}
-              </p>
-
+              
               {/* Accordion List */}
               <div
                 className={`flex flex-col gap-3 sm:gap-4 ${
