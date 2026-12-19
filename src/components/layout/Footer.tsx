@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { INDUSTRIES } from "@/data/industries";
 
-const INDUSTRY_COLUMN_SPLIT = Math.ceil(INDUSTRIES.length / 2);
+const INDUSTRY_COLUMN_SPLIT = Math.floor(INDUSTRIES.length / 2);
 
 export function Footer() {
   return (
@@ -51,8 +51,8 @@ export function Footer() {
         {/* Main Footer Body */}
         <div className="py-8 sm:py-12 border-b border-white/10">
           <div className="grid grid-cols-12 sm:gap-10 gap-y-8">
-            <div className="md:col-span-12 xl:col-span-4">
-              <h2 className="text-white leading-[1.2] text-2xl sm:text-3xl lg:text-3xl font-medium mb-6">
+            <div className="md:col-span-12 xl:col-span-5">
+              <h2 className="text-white leading-[1.2] text-2xl sm:text-3xl lg:text-40 font-medium mb-6">
                 Begin your path to success <br /> contact us today.
               </h2>
               <Link
@@ -120,7 +120,7 @@ export function Footer() {
               </div>
             </div>
 
-            <div className="md:col-span-5 sm:col-span-6 col-span-12 xl:col-span-4">
+            <div className="md:col-span-5 sm:col-span-6 col-span-12 xl:col-span-3">
               <div className="flex flex-col gap-3 sm:gap-4">
                 <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Industries</p>
                 <Link
@@ -136,7 +136,7 @@ export function Footer() {
                         {industries.map((industry) => (
                           <Link
                             key={industry.slug}
-                            className="whitespace-nowrap text-white/40 text-xs sm:text-sm hover:text-white transition"
+                            className="whitespace-nowrap text-white/40 text-xs sm:text-sm xl:text-xs hover:text-white transition"
                             href={`/industries/${industry.slug}`}
                           >
                             {industry.name}
