@@ -87,7 +87,7 @@ export function Footer() {
               </div>
             </div>
 
-            <div className="md:col-span-4 sm:col-span-6 col-span-12 xl:col-span-2">
+            <div className="md:col-span-4 sm:col-span-6 col-span-12 xl:col-span-2 -translate-x-5">
               <div className="flex flex-col gap-3 sm:gap-4 w-fit">
                 <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Capabilities</p>
                 <div>
@@ -120,10 +120,10 @@ export function Footer() {
 
             <div className="md:col-span-5 sm:col-span-6 col-span-12 xl:col-span-3">
               <div className="flex flex-col gap-3 sm:gap-4">
-                <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Industries</p>
+                <p className="-translate-x-5 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Industries</p>
                 <div className="grid grid-cols-2 gap-x-4 gap-y-3 sm:gap-y-4">
                   <Link
-                    className="whitespace-nowrap text-white/40 text-xs sm:text-sm hover:text-white transition"
+                    className="odd:-translate-x-5 whitespace-nowrap text-white/40 text-xs sm:text-sm hover:text-white transition"
                     href="/industries"
                   >
                     All Industries
@@ -131,7 +131,7 @@ export function Footer() {
                   {INDUSTRIES.map((industry) => (
                     <Link
                       key={industry.slug}
-                      className="whitespace-nowrap text-white/40 text-xs sm:text-sm hover:text-white transition"
+                      className="odd:-translate-x-5 whitespace-nowrap text-white/40 text-xs sm:text-sm hover:text-white transition"
                       href={`/industries/${industry.slug}`}
                     >
                       {industry.name}
