@@ -6,11 +6,49 @@ import { MainContent } from "@/components/layout/MainContent";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 
+const siteTitle = "Business Advisory & Strategy Consulting in Kenya | Arvanto";
+const siteDescription =
+  "Business advisory and value creation consultancy in Nairobi, serving Kenya, East Africa and global markets with strategy, AI, data, risk and transformation.";
+
+const organizationStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://arvantoadvisory.com/#organization",
+  name: "Arvanto",
+  url: "https://arvantoadvisory.com",
+  logo: "https://arvantoadvisory.com/icon.svg",
+  description: siteDescription,
+  areaServed: [
+    { "@type": "Country", name: "Kenya" },
+    { "@type": "Place", name: "East Africa" },
+    { "@type": "Place", name: "Global markets" },
+  ],
+  knowsAbout: [
+    "Business advisory",
+    "Business consultancy",
+    "Strategy consulting",
+    "Corporate strategy",
+    "Business transformation",
+    "Digital transformation",
+    "AI consulting",
+    "AI strategy",
+    "Data and decision intelligence",
+    "Quantitative risk",
+    "Value creation advisory",
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+254743057056",
+    email: "contact@arvanto.com",
+    contactType: "Business enquiries",
+    availableLanguage: "English",
+  },
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://arvantoadvisory.com"),
-  title: "Arvanto — Strategy. Intelligence. Transformation.",
-  description:
-    "Global Business Transformation & Value Creation Consultancy combining strategy, artificial intelligence, data analytics, and quantitative intelligence.",
+  title: siteTitle,
+  description: siteDescription,
   icons: {
     icon: "/icon.svg",
     shortcut: "/favicon.svg",
@@ -18,14 +56,20 @@ export const metadata: Metadata = {
   },
   keywords: [
     "Arvanto",
-    "Business Transformation",
-    "Value Creation",
+    "Business Advisory",
+    "Business Consultancy",
+    "Strategy Consulting",
     "Corporate Strategy",
+    "Business Transformation",
+    "Digital Transformation",
     "AI Consulting",
-    "Data Analytics",
+    "AI Strategy",
+    "Data & Decision Intelligence",
+    "Risk & Performance",
     "Quantitative Risk",
-    "Kenya",
+    "Management Consulting Kenya",
     "East Africa",
+    "Value Creation Advisory",
   ],
   authors: [{ name: "Arvanto" }],
   alternates: {
@@ -36,9 +80,8 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Arvanto — Strategy. Intelligence. Transformation.",
-    description:
-      "Turning complexity into opportunity. We combine strategy, technology, data, and quantitative intelligence to help organizations build resilient businesses.",
+    title: siteTitle,
+    description: siteDescription,
     url: "https://arvantoadvisory.com",
     type: "website",
     locale: "en_US",
@@ -54,9 +97,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Arvanto — Strategy. Intelligence. Transformation.",
-    description:
-      "Turning complexity into opportunity. We combine strategy, technology, data, and quantitative intelligence to help organizations build resilient businesses.",
+    title: siteTitle,
+    description: siteDescription,
     images: ["/og-image.svg"],
   },
 };
@@ -69,6 +111,15 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className="bg-page dark:bg-page-dark text-dark dark:text-white antialiased transition-colors duration-300">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationStructuredData).replace(
+              /</g,
+              "\\u003c",
+            ),
+          }}
+        />
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem={true}>
           <Header />
           <MainContent>{children}</MainContent>
