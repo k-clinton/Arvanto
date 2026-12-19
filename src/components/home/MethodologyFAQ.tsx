@@ -6,9 +6,22 @@ import { Icon } from "@iconify/react";
 import { METHODOLOGY_STEPS } from "@/data/methodology";
 import { FAQS } from "@/data/faqs";
 
+const faqStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+};
+
 export function MethodologyFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
-  const [activeTab, setActiveTab] = useState<"methodology" | "faqs">("methodology");
+  const [activeTab, setActiveTab] = useState<"methodology" | "faqs">("faqs");
 
   const toggleAccordion = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -16,6 +29,12 @@ export function MethodologyFAQ() {
 
   return (
     <section className="py-8 sm:py-12 bg-page dark:bg-page-dark" id="faqs">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqStructuredData).replace(/</g, "\\u003c"),
+        }}
+      />
       <div className="container max-w-8xl mx-auto px-5 2xl:px-0">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Sticky image on the left */}
@@ -106,7 +125,7 @@ export function MethodologyFAQ() {
               <p className="text-sm sm:text-base text-dark/50 dark:text-white/50 mb-6 sm:mb-8 leading-relaxed">
                 {activeTab === "methodology"
                   ? "We follow a clear and rigorous process that prioritises transparency, quantified impact, and sustainable execution at every stage."
-                  : "Clear answers on how we partner with enterprise leaders, structure engagements, and quantify value."}
+                  : "Answers about our strategy, AI, risk, transformation and business advisory services in Kenya and East Africa."}
               </p>
 
               {/* Accordion List */}
