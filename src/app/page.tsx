@@ -10,9 +10,9 @@ import { VideoBanner } from "@/components/home/VideoBanner";
 import { MethodologyFAQ } from "@/components/home/MethodologyFAQ";
 
 export const metadata: Metadata = {
-  title: "Arvanto | Business Advisory, Strategy & Transformation",
+  title: "Business Advisory & Strategy Consulting in Kenya | Arvanto",
   description:
-    "Arvanto combines strategy, data intelligence and practical AI to help organisations make better decisions, navigate complexity and deliver measurable business value.",
+    "Strategy consulting and business advisory in Kenya and East Africa. Arvanto combines AI, data intelligence and transformation to create measurable value.",
   alternates: {
     canonical: "/",
   },
