@@ -49,6 +49,93 @@ const ARTICLE_IMAGES = {
 
 export const INSIGHTS: Insight[] = [
   {
+    id: "blog_4",
+    slug: "decision-velocity-organisational-productivity",
+    title: "Decision Velocity: The Hidden Driver of Organisational Productivity",
+    category: "Strategy & Transformation",
+    date: "Dec 20, 2026",
+    readTime: "7–8 min read",
+    excerpt:
+      "Decision velocity—the speed and quality with which organisations move from insight to committed action—is a powerful, often overlooked driver of productivity.",
+    image: "/images/page-hero-strategy.jpg",
+    author: "Arvanto Advisory Team",
+    sections: [
+      {
+        heading: "Why Decision Speed Matters More Than Effort",
+        paragraphs: [
+          "Most organisations measure productivity through visible activity — hours worked, tasks completed, meetings held, or output volume. Yet the single greatest constraint on organisational productivity is rarely the volume of work. It is the speed and quality of decisions.",
+          "Decision velocity — the rate at which an organisation can move from insight to committed action — is one of the most powerful and least systematically managed drivers of performance. In our business advisory and strategy consulting work across Kenya, East Africa, and international markets, we consistently find that organisations with higher decision velocity outperform peers even when they have similar talent, technology, and resources.",
+          "When decisions move slowly, several costs compound:",
+        ],
+        points: [
+          "Opportunities decay while waiting for alignment.",
+          "Teams remain in holding patterns, reducing effective capacity.",
+          "Risk increases as market or competitive conditions shift.",
+          "Energy is wasted on rework, escalation, and repeated discussions.",
+        ],
+        quote:
+          "This is not about reckless speed. It is about reducing unnecessary friction between understanding a situation and acting on it.",
+      },
+      {
+        heading: "The Four Levers of Decision Velocity",
+        paragraphs: [
+          "In our transformation and operating-model work, we focus leaders on four practical levers.",
+        ],
+      },
+      {
+        heading: "1. Decision rights clarity",
+        paragraphs: [
+          "Ambiguity about who owns a decision is the most common source of delay. High-performing organisations make decision rights explicit — who recommends, who must be consulted, who decides, and who is informed. This is a core design element of any serious operating model redesign.",
+        ],
+      },
+      {
+        heading: "2. Information readiness",
+        paragraphs: [
+          "Decisions stall when the required data or analysis is incomplete, scattered, or arrives too late. Investing in decision-grade information systems and AI-supported intelligence dramatically shortens the time between question and answer. This is where data intelligence and AI consulting create direct productivity gains.",
+        ],
+      },
+      {
+        heading: "3. Meeting and governance discipline",
+        paragraphs: [
+          "Many organisations drown decisions in excessive forums. Streamlining governance cascades, reducing redundant committees, and enforcing clear decision agendas can recover substantial executive capacity. The goal is fewer, sharper decision forums rather than more discussion.",
+        ],
+      },
+      {
+        heading: "4. Bias toward reversible decisions",
+        paragraphs: [
+          "Not every decision requires the same level of analysis or consensus. Distinguishing between one-way and two-way door decisions (a concept popularised by Amazon and highly relevant in fast-moving markets) allows organisations to move quickly on reversible choices while reserving heavier process for irreversible ones.",
+        ],
+      },
+      {
+        heading: "Measuring What Matters",
+        paragraphs: [
+          "What gets measured improves. Leading organisations track decision velocity indicators such as:",
+        ],
+        points: [
+          "Average time from issue identification to decision",
+          "Percentage of decisions made at the appropriate level (without unnecessary escalation)",
+          "Cycle time for key recurring decisions (pricing, capital allocation, hiring, product prioritisation)",
+          "Ratio of decisions implemented versus decisions revisited or reversed",
+          "These metrics turn an abstract concept into a manageable performance system.",
+        ],
+      },
+      {
+        heading: "Relevance for East African Organisations",
+        paragraphs: [
+          "In environments characterised by rapid market shifts, regulatory change, and competitive intensity, decision velocity becomes a strategic advantage. Organisations that can sense change and respond faster than competitors protect margin, capture opportunity, and build resilience. This capability is increasingly differentiating in Kenya and across East Africa.",
+          "Business transformation programmes that ignore decision velocity often improve processes on paper while leaving the organisation just as slow in practice. The highest-ROI interventions deliberately redesign how decisions are prepared, made, and executed.",
+        ],
+      },
+      {
+        heading: "From Busy to Decisive",
+        paragraphs: [
+          "True organisational productivity is not the result of people working longer or harder. It is the result of an organisation that can decide with clarity, speed, and accountability. When strategy consulting, operating model design, and performance systems are aligned around decision velocity, the entire enterprise becomes more effective without simply adding more hours or headcount.",
+          "Leaders who treat decision velocity as a core management discipline unlock capacity that remains invisible to traditional productivity metrics. In a world where advantage increasingly belongs to the fast and the clear, this discipline is no longer optional.",
+        ],
+      },
+    ],
+  },
+  {
     id: "blog_1",
     slug: "ai-agents-in-enterprise-strategy",
     title: "Deploying Autonomous AI Agents in Enterprise Strategy",
