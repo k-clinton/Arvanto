@@ -48,7 +48,9 @@ export default async function InsightDetailPage({ params }: Props) {
     notFound();
   }
 
-  const relatedInsights = INSIGHTS.filter((item) => item.id !== article.id);
+  const relatedInsights = INSIGHTS.filter(
+    (item) => item.id !== article.id,
+  ).slice(0, 2);
   const articleIndex = INSIGHTS.findIndex((item) => item.id === article.id);
   const previousInsight = INSIGHTS[articleIndex + 1];
   const nextInsight = INSIGHTS[articleIndex - 1];
