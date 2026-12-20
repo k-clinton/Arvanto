@@ -85,7 +85,7 @@ export default async function InsightsPage({
           aria-label="Insight articles"
           className="order-1 lg:col-start-2 lg:row-start-1"
         >
-          <div className="mb-9 flex items-end justify-between gap-4 border-b border-dark/15 pb-4 dark:border-white/15">
+          <div className="mb-9 flex items-end justify-between gap-4">
             <h2 className="text-xl font-semibold sm:text-2xl">
               {searchTerm || activeCategory ? "Search results" : "Latest posts"}
             </h2>
@@ -100,7 +100,7 @@ export default async function InsightsPage({
               {visibleInsights.map((insight, index) => (
                 <article
                   key={insight.id}
-                  className="group mb-12 border-b border-dark/15 pb-10 last:mb-0 last:border-0 last:pb-0 dark:border-white/15 sm:mb-16 sm:pb-14"
+                  className="group mb-12 sm:mb-16"
                 >
                   <Link
                     href={`/insights/${insight.slug}`}
