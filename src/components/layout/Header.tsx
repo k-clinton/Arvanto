@@ -12,8 +12,9 @@ export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const pathname = usePathname();
 
-  // Use white content over the transparent header, then switch to theme-aware colors when scrolled.
-  const useDarkContent = isScrolled;
+  const isLightHeroPage =
+    pathname === "/insights" || pathname.startsWith("/insights/");
+  const useDarkContent = isScrolled || isLightHeroPage;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -87,7 +88,7 @@ export function Header() {
           rounded-full
           transition-all duration-500 ease-in-out
           outline-none border-none
-          ${isScrolled
+          ${useDarkContent
             ? "bg-white/95 dark:bg-dark/95 backdrop-blur-md shadow-[0_8px_40px_rgba(0,0,0,0.12)] dark:shadow-[0_8px_40px_rgba(0,0,0,0.4)]"
             : "bg-transparent shadow-none"
           }
