@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Icon } from "@iconify/react";
-import { INSIGHTS } from "@/data/insights";
+import { InsightShare } from "@/components/common/InsightShare";
 import { PageHero } from "@/components/common/PageHero";
+import { INSIGHTS } from "@/data/insights";
 
 export const metadata: Metadata = {
   title: "Business Strategy, AI & Transformation Insights | Arvanto",
@@ -14,8 +15,71 @@ export const metadata: Metadata = {
   },
 };
 
-export default function InsightsPage() {
+interface InsightsPageProps {
+  searchParams: Promise<{
+    search?: string | string[];
+    category?: string | string[];
+  }>;
+}
+
+const TAGS = [
+  "AI",
+  "Strategy",
+  "Transformation",
+  "Risk",
+  "Operating model",
+  "East African",
+];
+
+const INSTAGRAM_IMAGES = [
+  "/images/page-hero-team.jpg",
+  "/images/page-hero-technology.jpg",
+  "/images/page-hero-finance.jpg",
+  "/images/page-hero-city.jpg",
+];
+
+function firstValue(value?: string | string[]) {
+  return Array.isArray(value) ? (value[0] ?? "") : (value ?? "");
+}
+
+export default async function InsightsPage({
+  searchParams,
+}: InsightsPageProps) {
+  const params = await searchParams;
+  const searchTerm = firstValue(params.search).trim();
+  const selectedCategory = firstValue(params.category);
   const categories = [...new Set(INSIGHTS.map((insight) => insight.category))];
+  const activeCategory = categories.includes(selectedCategory)
+    ? selectedCategory
+    : "";
+  const normalizedSearch = searchTerm.toLowerCase();
+  const searchTokens = normalizedSearch.split(/\s+/).filter(Boolean);
+
+  const visibleInsights = INSIGHTS.filter((insight) => {
+    const matchesCategory =
+      !activeCategory || insight.category === activeCategory;
+    const searchableText = [
+      insight.title,
+      insight.excerpt,
+      insight.category,
+      ...insight.sections.flatMap((section) => [
+        section.heading,
+        ...section.paragraphs,
+        section.quote ?? "",
+        ...(section.points ?? []),
+      ]),
+    ]
+      .join(" ")
+      .toLowerCase();
+
+    const matchesSearch = searchTokens.every((token) =>
+      token === "ai"
+        ? /\bai\b/.test(searchableText)
+        : searchableText.includes(token),
+    );
+
+    return matchesCategory && matchesSearch;
+  });
 
   return (
     <div className="min-h-screen bg-page text-dark dark:bg-page-dark dark:text-white">
@@ -31,97 +95,152 @@ export default function InsightsPage() {
         ]}
       />
 
-      <div className="container mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 pb-16 sm:gap-14 lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-16 lg:pb-24">
+      <div className="container mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 pb-16 pt-12 sm:gap-16 sm:pt-16 lg:grid-cols-[270px_minmax(0,1fr)] lg:gap-20 lg:pb-24">
         <section
-          aria-label="Latest insights"
+          aria-label="Insight articles"
           className="order-1 lg:col-start-2 lg:row-start-1"
         >
-          <div className="mb-7 flex items-end justify-between border-b border-dark/15 pb-4 dark:border-white/15">
+          <div className="mb-9 flex items-end justify-between gap-4 border-b border-dark/15 pb-4 dark:border-white/15">
             <h2 className="text-xl font-semibold sm:text-2xl">
-              Latest perspectives
+              {searchTerm || activeCategory ? "Search results" : "Latest posts"}
             </h2>
             <span className="text-sm text-dark/55 dark:text-white/55">
-              {INSIGHTS.length} briefings
+              {visibleInsights.length}{" "}
+              {visibleInsights.length === 1 ? "article" : "articles"}
             </span>
           </div>
 
-          <div className="space-y-10 sm:space-y-14">
-            {INSIGHTS.map((insight, index) => (
-              <article
-                key={insight.id}
-                className="group grid overflow-hidden rounded-[1.75rem] border border-dark/10 bg-white/45 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-white/10 dark:bg-white/[0.04] sm:grid-cols-[0.92fr_1.08fr]"
-              >
-                <Link
-                  href={`/insights/${insight.slug}`}
-                  className="relative block min-h-60 overflow-hidden sm:min-h-[340px]"
-                  aria-label={`Read ${insight.title}`}
+          {visibleInsights.length > 0 ? (
+            <div>
+              {visibleInsights.map((insight, index) => (
+                <article
+                  key={insight.id}
+                  className="group mb-12 border-b border-dark/15 pb-10 last:mb-0 last:border-0 last:pb-0 dark:border-white/15 sm:mb-16 sm:pb-14"
                 >
-                  <Image
-                    src={insight.image}
-                    alt=""
-                    fill
-                    priority={index === 0}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <span className="absolute left-5 top-5 rounded-full bg-page px-4 py-2 text-xs font-semibold text-dark shadow-sm dark:bg-page-dark dark:text-white">
-                    {insight.date}
-                  </span>
-                </Link>
+                  <Link
+                    href={`/insights/${insight.slug}`}
+                    className="relative block aspect-[16/10] overflow-hidden"
+                    aria-label={`Read ${insight.title}`}
+                  >
+                    <Image
+                      src={insight.image}
+                      alt=""
+                      fill
+                      priority={index === 0}
+                      sizes="(max-width: 1024px) 100vw, 75vw"
+                      className="object-cover transition-transform duration-700 group-hover:scale-[1.025]"
+                    />
+                    <span className="absolute left-0 top-0 flex min-w-16 flex-col items-center bg-dark/80 px-3 py-2 text-white">
+                      <span className="text-lg font-semibold leading-none">
+                        {insight.date.split(" ")[1]?.replace(",", "")}
+                      </span>
+                      <span className="mt-1 text-[11px] uppercase tracking-wider">
+                        {insight.date.split(" ")[0]}
+                      </span>
+                    </span>
+                  </Link>
 
-                <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
-                  <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold uppercase tracking-[0.12em] text-primary">
-                    <span>{insight.category}</span>
-                    <span aria-hidden="true" className="h-1 w-1 rounded-full bg-primary/60" />
-                    <span className="text-dark/50 dark:text-white/50">
-                      {insight.readTime}
-                    </span>
+                  <div className="pt-6 sm:pt-8">
+                    <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold uppercase tracking-[0.12em] text-primary">
+                      <span>{insight.category}</span>
+                      <span aria-hidden="true">/</span>
+                      <span>{insight.readTime}</span>
+                    </div>
+                    <h2 className="max-w-3xl text-2xl font-semibold leading-tight tracking-tight transition-colors group-hover:text-primary sm:text-3xl">
+                      <Link href={`/insights/${insight.slug}`}>
+                        {insight.title}
+                      </Link>
+                    </h2>
+                    <p className="mt-4 max-w-3xl text-sm leading-7 text-dark/70 dark:text-white/70 sm:text-base">
+                      {insight.excerpt}
+                    </p>
+                    <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
+                      <span className="text-xs text-dark/55 dark:text-white/55">
+                        By {insight.author}
+                      </span>
+                      <div className="flex items-center gap-6">
+                        <Link
+                          href={`/insights/${insight.slug}`}
+                          className="inline-flex items-center gap-2 text-sm font-semibold text-dark transition-colors hover:text-primary dark:text-white"
+                        >
+                          Read more
+                          <Icon
+                            icon="ph:arrow-right-bold"
+                            aria-hidden="true"
+                          />
+                        </Link>
+                        <InsightShare
+                          slug={insight.slug}
+                          title={insight.title}
+                        />
+                      </div>
+                    </div>
                   </div>
-                  <h2 className="text-2xl font-semibold leading-tight tracking-tight transition-colors group-hover:text-primary sm:text-3xl">
-                    <Link href={`/insights/${insight.slug}`}>
-                      {insight.title}
-                    </Link>
-                  </h2>
-                  <p className="mt-4 text-sm leading-7 text-dark/65 dark:text-white/65 sm:text-base">
-                    {insight.excerpt}
-                  </p>
-                  <div className="mt-6 flex items-center justify-between gap-4 border-t border-dark/10 pt-5 dark:border-white/10">
-                    <span className="text-xs text-dark/55 dark:text-white/55">
-                      By {insight.author}
-                    </span>
-                    <Link
-                      href={`/insights/${insight.slug}`}
-                      className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-dark transition-colors hover:text-primary dark:text-white"
-                    >
-                      Read briefing
-                      <Icon
-                        icon="ph:arrow-up-right-bold"
-                        aria-hidden="true"
-                        className="text-primary"
-                      />
-                    </Link>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
+                </article>
+              ))}
+            </div>
+          ) : (
+            <div className="py-12">
+              <p className="text-lg font-semibold">No insights found.</p>
+              <p className="mt-2 text-sm text-dark/60 dark:text-white/60">
+                Try another search term or browse all of our latest posts.
+              </p>
+              <Link
+                href="/insights"
+                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary"
+              >
+                Clear search
+                <Icon icon="ph:arrow-right-bold" aria-hidden="true" />
+              </Link>
+            </div>
+          )}
         </section>
 
-        <aside className="order-2 space-y-6 lg:col-start-1 lg:row-start-1">
-          <section className="rounded-3xl border border-dark/10 bg-white/50 p-6 dark:border-white/10 dark:bg-white/[0.04]">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">
-              The Arvanto view
-            </p>
-            <h2 className="mt-3 text-xl font-semibold">Ideas into action</h2>
-            <p className="mt-3 text-sm leading-6 text-dark/65 dark:text-white/65">
-              Practical thinking for leaders building resilient organisations,
-              adopting technology and turning strategy into measurable progress.
-            </p>
+        <aside className="order-2 space-y-9 lg:col-start-1 lg:row-start-1">
+          <section aria-labelledby="insight-search-title">
+            <h2
+              id="insight-search-title"
+              className="mb-4 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+            >
+              Search
+            </h2>
+            <form action="/insights" role="search" className="relative">
+              <input
+                type="search"
+                name="search"
+                defaultValue={searchTerm}
+                placeholder="Search insights..."
+                aria-label="Search insights"
+                className="w-full border-b border-dark/25 bg-transparent py-3 pr-10 text-sm outline-none placeholder:text-dark/45 focus:border-primary dark:border-white/25 dark:placeholder:text-white/45"
+              />
+              <button
+                type="submit"
+                aria-label="Submit search"
+                className="absolute right-0 top-1/2 -translate-y-1/2 p-2 text-dark/60 transition-colors hover:text-primary dark:text-white/60"
+              >
+                <Icon icon="ph:magnifying-glass-bold" aria-hidden="true" />
+              </button>
+            </form>
           </section>
 
-          <section className="rounded-3xl border border-dark/10 bg-white/50 p-6 dark:border-white/10 dark:bg-white/[0.04]">
-            <h2 className="text-lg font-semibold">Topics</h2>
-            <ul className="mt-4 space-y-3">
+          <section aria-labelledby="insight-categories-title">
+            <h2
+              id="insight-categories-title"
+              className="mb-4 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+            >
+              Categories
+            </h2>
+            <ul className="space-y-3 text-sm">
+              <li>
+                <Link
+                  href="/insights"
+                  className={`transition-colors hover:text-primary ${
+                    !activeCategory ? "font-semibold text-primary" : ""
+                  }`}
+                >
+                  All categories
+                </Link>
+              </li>
               {categories.map((category) => {
                 const count = INSIGHTS.filter(
                   (insight) => insight.category === category,
@@ -130,11 +249,21 @@ export default function InsightsPage() {
                 return (
                   <li
                     key={category}
-                    className="flex items-center justify-between gap-3 border-b border-dark/10 pb-3 text-sm last:border-0 last:pb-0 dark:border-white/10"
+                    className="flex items-center justify-between gap-3"
                   >
-                    <span>{category}</span>
+                    <Link
+                      href={`/insights?category=${encodeURIComponent(category)}`}
+                      aria-current={activeCategory === category ? "page" : undefined}
+                      className={`transition-colors hover:text-primary ${
+                        activeCategory === category
+                          ? "font-semibold text-primary"
+                          : ""
+                      }`}
+                    >
+                      {category}
+                    </Link>
                     <span className="text-xs text-dark/45 dark:text-white/45">
-                      {count.toString().padStart(2, "0")}
+                      ({count})
                     </span>
                   </li>
                 );
@@ -142,26 +271,31 @@ export default function InsightsPage() {
             </ul>
           </section>
 
-          <section className="rounded-3xl border border-dark/10 bg-white/50 p-6 dark:border-white/10 dark:bg-white/[0.04]">
-            <h2 className="text-lg font-semibold">Recent briefings</h2>
-            <ul className="mt-4 space-y-4">
+          <section aria-labelledby="insight-recent-title">
+            <h2
+              id="insight-recent-title"
+              className="mb-5 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+            >
+              Latest posts
+            </h2>
+            <ul className="space-y-5">
               {INSIGHTS.map((insight) => (
                 <li key={insight.id}>
                   <Link
                     href={`/insights/${insight.slug}`}
                     className="group flex gap-4"
                   >
-                    <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl">
+                    <span className="relative h-[72px] w-[82px] shrink-0 overflow-hidden">
                       <Image
                         src={insight.image}
                         alt=""
                         fill
-                        sizes="64px"
-                        className="object-cover transition-transform duration-500 group-hover:scale-110"
+                        sizes="82px"
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                     </span>
                     <span>
-                      <span className="block text-[11px] uppercase tracking-wider text-dark/50 dark:text-white/50">
+                      <span className="block text-[11px] text-dark/50 dark:text-white/50">
                         {insight.date}
                       </span>
                       <span className="mt-1 block text-sm font-semibold leading-snug transition-colors group-hover:text-primary">
@@ -174,24 +308,50 @@ export default function InsightsPage() {
             </ul>
           </section>
 
-          <Link
-            href="/contactus"
-            className="group flex items-center justify-between gap-4 rounded-3xl bg-dark p-6 text-white transition-colors hover:bg-primary dark:bg-white dark:text-dark dark:hover:bg-primary dark:hover:text-white"
-          >
-            <span>
-              <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-white/65 dark:text-dark/60">
-                Continue the conversation
-              </span>
-              <span className="mt-2 block text-lg font-semibold">
-                Talk with our team
-              </span>
-            </span>
-            <Icon
-              icon="ph:arrow-up-right-bold"
-              aria-hidden="true"
-              className="shrink-0 text-xl"
-            />
-          </Link>
+          <section aria-labelledby="insight-instagram-title">
+            <h2
+              id="insight-instagram-title"
+              className="mb-4 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+            >
+              Instagram
+            </h2>
+            <div className="grid grid-cols-2 gap-2">
+              {INSTAGRAM_IMAGES.map((src) => (
+                <span
+                  key={src}
+                  className="relative aspect-square overflow-hidden"
+                >
+                  <Image
+                    src={src}
+                    alt=""
+                    fill
+                    sizes="(max-width: 1024px) 50vw, 130px"
+                    className="object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </span>
+              ))}
+            </div>
+          </section>
+
+          <section aria-labelledby="insight-tags-title">
+            <h2
+              id="insight-tags-title"
+              className="mb-4 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+            >
+              Tags
+            </h2>
+            <div className="flex flex-wrap gap-x-4 gap-y-2">
+              {TAGS.map((tag) => (
+                <Link
+                  key={tag}
+                  href={`/insights?search=${encodeURIComponent(tag)}`}
+                  className="text-sm text-dark/65 transition-colors hover:text-primary dark:text-white/65"
+                >
+                  {tag}
+                </Link>
+              ))}
+            </div>
+          </section>
         </aside>
       </div>
     </div>
