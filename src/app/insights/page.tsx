@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Icon } from "@iconify/react";
 import { INSIGHTS } from "@/data/insights";
+import { PageHero } from "@/components/common/PageHero";
 
 export const metadata: Metadata = {
   title: "Business Strategy, AI & Transformation Insights | Arvanto",
@@ -18,19 +19,17 @@ export default function InsightsPage() {
 
   return (
     <div className="min-h-screen bg-page text-dark dark:bg-page-dark dark:text-white">
-      <header className="container mx-auto max-w-7xl px-5 pb-10 pt-12 sm:pb-14 sm:pt-16 lg:pb-16 lg:pt-20">
-        <p className="mb-4 flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-primary">
-          <Icon icon="ph:newspaper-clipping-bold" aria-hidden="true" />
-          Arvanto research & briefings
-        </p>
-        <h1 className="max-w-4xl text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-7xl">
-          Insights for decisions that move business forward.
-        </h1>
-        <p className="mt-5 max-w-2xl text-base leading-relaxed text-dark/65 dark:text-white/65 sm:text-lg">
-          Clear perspectives on strategy, technology and performance to help
-          leaders navigate complexity with confidence.
-        </p>
-      </header>
+      <PageHero
+        eyebrow="Arvanto Research & Briefings"
+        title="Insights & Thought Leadership"
+        description="Executive perspectives on corporate strategy, artificial intelligence implementation, quantitative risk management, and operating model redesign."
+        images={[
+          "/images/page-hero-technology.jpg",
+          "/images/page-hero-strategy.jpg",
+          "/images/page-hero-finance.jpg",
+          "/images/page-hero-city.jpg",
+        ]}
+      />
 
       <div className="container mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 pb-16 sm:gap-14 lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-16 lg:pb-24">
         <section
