@@ -31,7 +31,7 @@ export function InsightsSection() {
 
         {/* 3 Grid Cards */}
         <div className="grid sm:grid-cols-2 grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-12">
-          {INSIGHTS.map((blog) => (
+          {INSIGHTS.slice(0, 3).map((blog) => (
             <div key={blog.id} className="w-full">
               <Link className="gap-4 group block" href={`/insights/${blog.slug}`}>
                 <div className="overflow-hidden rounded-2xl flex-shrink-0 h-[200px] sm:h-[220px] relative mb-4">
