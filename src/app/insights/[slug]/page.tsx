@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Icon } from "@iconify/react";
 import { INSIGHTS } from "@/data/insights";
+import { PageHero } from "@/components/common/PageHero";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -48,49 +49,23 @@ export default async function InsightDetailPage({ params }: Props) {
 
   return (
     <div className="min-h-screen bg-page text-dark dark:bg-page-dark dark:text-white">
-      <header className="container mx-auto max-w-7xl px-5 pb-8 pt-8 sm:pb-12 sm:pt-12">
-        <Link
-          href="/insights"
-          className="mb-10 inline-flex items-center gap-2 text-sm font-semibold text-dark/60 transition-colors hover:text-primary dark:text-white/60"
-        >
-          <Icon icon="ph:arrow-left-bold" aria-hidden="true" />
-          All insights
-        </Link>
-
-        <div className="mx-auto max-w-5xl">
-          <div className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold uppercase tracking-[0.14em] text-primary sm:text-sm">
-            <span>{article.category}</span>
-            <span aria-hidden="true" className="h-1 w-1 rounded-full bg-primary/60" />
-            <span className="text-dark/55 dark:text-white/55">{article.date}</span>
-            <span aria-hidden="true" className="h-1 w-1 rounded-full bg-primary/60" />
-            <span className="text-dark/55 dark:text-white/55">
-              {article.readTime}
-            </span>
-          </div>
-          <h1 className="max-w-5xl text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-7xl">
-            {article.title}
-          </h1>
-          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-dark/65 dark:text-white/65 sm:text-xl">
-            {article.excerpt}
-          </p>
-          <p className="mt-6 text-sm text-dark/55 dark:text-white/55">
-            By <span className="font-semibold text-dark dark:text-white">{article.author}</span>
-          </p>
-        </div>
-      </header>
-
-      <div className="container mx-auto max-w-7xl px-5">
-        <div className="relative mx-auto aspect-[16/9] max-w-7xl overflow-hidden rounded-[1.75rem] sm:rounded-[2.5rem]">
-          <Image
-            src={article.image}
-            alt=""
-            fill
-            priority
-            sizes="(max-width: 1280px) 100vw, 1280px"
-            className="object-cover"
-          />
-        </div>
-      </div>
+      <PageHero
+        backLink={{ href: "/insights", label: "Back to Insights" }}
+        eyebrow={article.category}
+        title={article.title}
+        titleClassName="max-w-5xl text-3xl sm:text-4xl md:text-5xl"
+        description={article.excerpt}
+        images={[
+          article.image,
+          "/images/page-hero-city.jpg",
+          "/images/page-hero-strategy.jpg",
+          "/images/page-hero-team.jpg",
+        ]}
+      >
+        <p className="mt-5 text-xs text-white/75 sm:text-sm">
+          Published on {article.date} • {article.readTime} • By {article.author}
+        </p>
+      </PageHero>
 
       <div className="container mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 pb-16 pt-10 sm:gap-14 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-20 lg:pb-24">
         <article className="order-1 mx-auto w-full max-w-3xl">
