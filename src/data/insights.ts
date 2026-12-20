@@ -3,12 +3,14 @@ export interface InsightSection {
   paragraphs: string[];
   quote?: string;
   points?: string[];
-  image?: {
-    src: string;
-    alt: string;
-    width: number;
-    height: number;
-  };
+  images?: InsightImage[];
+}
+
+export interface InsightImage {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
 }
 
 export interface Insight {
@@ -23,6 +25,27 @@ export interface Insight {
   author: string;
   sections: InsightSection[];
 }
+
+const ARTICLE_IMAGES = {
+  lead: {
+    src: "/images/insights/article-content-1.jpg",
+    alt: "Professional checking a smartphone outside an office building.",
+    width: 1000,
+    height: 513,
+  },
+  workspace: {
+    src: "/images/insights/article-content-2.jpg",
+    alt: "Laptop set out for a focused working session.",
+    width: 705,
+    height: 750,
+  },
+  call: {
+    src: "/images/insights/article-content-3.jpg",
+    alt: "Professional taking a call while holding a cup of coffee.",
+    width: 705,
+    height: 750,
+  },
+} satisfies Record<string, InsightImage>;
 
 export const INSIGHTS: Insight[] = [
   {
@@ -45,12 +68,7 @@ export const INSIGHTS: Insight[] = [
         ],
         quote:
           "The most valuable first agent is not the most autonomous one. It is the one that makes a meaningful workflow more dependable.",
-        image: {
-          src: "/images/insights/article-content-1.jpg",
-          alt: "Professional checking a smartphone outside an office building.",
-          width: 1000,
-          height: 513,
-        },
+        images: [ARTICLE_IMAGES.lead],
       },
       {
         heading: "Choose the workflow before the model",
@@ -63,12 +81,7 @@ export const INSIGHTS: Insight[] = [
           "Define which actions an agent may suggest, prepare or execute, and which always require approval.",
           "Test against ordinary cases as well as incomplete, ambiguous and out-of-policy requests.",
         ],
-        image: {
-          src: "/images/insights/article-content-2.jpg",
-          alt: "Laptop set out for a focused working session.",
-          width: 705,
-          height: 750,
-        },
+        images: [ARTICLE_IMAGES.workspace, ARTICLE_IMAGES.call],
       },
       {
         heading: "Build governance into the workflow",
@@ -76,12 +89,6 @@ export const INSIGHTS: Insight[] = [
           "Autonomy should be earned through evidence. Start with a supervised mode in which the agent prepares work and a named person approves it. Review quality, exceptions and user feedback before expanding permissions. Keep a record of the information used, actions taken and approvals so that a decision can be understood after the fact.",
           "Ownership matters as much as technical controls. Business teams should define acceptable outcomes, technology teams should manage access and reliability, and risk and legal specialists should help set boundaries. A clear owner needs the authority to pause the system when its behaviour changes or the underlying process is redesigned.",
         ],
-        image: {
-          src: "/images/insights/article-content-3.jpg",
-          alt: "Professional taking a call while holding a cup of coffee.",
-          width: 705,
-          height: 750,
-        },
       },
       {
         heading: "Scale by learning, not by copying",
@@ -112,12 +119,7 @@ export const INSIGHTS: Insight[] = [
         ],
         quote:
           "A transformation earns confidence when teams can explain not only what changed, but how that change affected performance.",
-        image: {
-          src: "/images/insights/article-content-1.jpg",
-          alt: "Professional checking a smartphone outside an office building.",
-          width: 1000,
-          height: 513,
-        },
+        images: [ARTICLE_IMAGES.lead],
       },
       {
         heading: "Build a baseline before implementation",
@@ -130,12 +132,7 @@ export const INSIGHTS: Insight[] = [
           "Distinguish one-time implementation costs from recurring operating costs.",
           "Record assumptions, dependencies and external factors alongside the baseline.",
         ],
-        image: {
-          src: "/images/insights/article-content-2.jpg",
-          alt: "Laptop set out for a focused working session.",
-          width: 705,
-          height: 750,
-        },
+        images: [ARTICLE_IMAGES.workspace, ARTICLE_IMAGES.call],
       },
       {
         heading: "Track value through delivery",
@@ -143,12 +140,6 @@ export const INSIGHTS: Insight[] = [
           "A programme can deliver its milestones without delivering its benefits. Review value at regular points alongside delivery status, and ask whether people have adopted the new process, whether the process performs as designed and whether the expected outcome is emerging. If one link fails, the team can respond before the gap becomes difficult to recover.",
           "Use a small set of measures that support decisions rather than a dashboard full of activity. When a benefit is behind plan, assign an owner to investigate the cause and propose a corrective action. Keep forecast value distinct from realised value so that leaders can see both the opportunity and the evidence.",
         ],
-        image: {
-          src: "/images/insights/article-content-3.jpg",
-          alt: "Professional taking a call while holding a cup of coffee.",
-          width: 705,
-          height: 750,
-        },
       },
       {
         heading: "Protect the value after launch",
@@ -179,12 +170,7 @@ export const INSIGHTS: Insight[] = [
         ],
         quote:
           "A scenario is not a prediction. It is a structured rehearsal for decisions the organisation may need to make.",
-        image: {
-          src: "/images/insights/article-content-1.jpg",
-          alt: "Professional checking a smartphone outside an office building.",
-          width: 1000,
-          height: 513,
-        },
+        images: [ARTICLE_IMAGES.lead],
       },
       {
         heading: "Choose scenarios that challenge the plan",
@@ -197,12 +183,7 @@ export const INSIGHTS: Insight[] = [
           "Test liquidity and covenant headroom as well as reported earnings.",
           "Include operational constraints such as supplier concentration or limited substitution options.",
         ],
-        image: {
-          src: "/images/insights/article-content-2.jpg",
-          alt: "Laptop set out for a focused working session.",
-          width: 705,
-          height: 750,
-        },
+        images: [ARTICLE_IMAGES.workspace, ARTICLE_IMAGES.call],
       },
       {
         heading: "Turn results into practical choices",
@@ -210,12 +191,6 @@ export const INSIGHTS: Insight[] = [
           "A model alone does not improve resilience. For each scenario, identify which decisions remain sound across a range of outcomes and which would need to change if conditions deteriorate. Options may include adjusting the pace of investment, strengthening cash visibility, diversifying critical suppliers or revisiting pricing and inventory policies.",
           "Agree on observable indicators and decision triggers before pressure arrives. Triggers should prompt a review, not replace judgement: a defined movement in an exposure, a sustained shift in a leading indicator or a breach of an internal tolerance can bring the right people together to act while options are still available.",
         ],
-        image: {
-          src: "/images/insights/article-content-3.jpg",
-          alt: "Professional taking a call while holding a cup of coffee.",
-          width: 705,
-          height: 750,
-        },
       },
       {
         heading: "Make stress-testing part of governance",
