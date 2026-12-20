@@ -28,7 +28,7 @@ export function InsightsSidebar({
       <section aria-labelledby="insight-search-title">
         <h2
           id="insight-search-title"
-          className="mb-4 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+          className="mb-4 text-sm font-semibold uppercase tracking-[0.12em]"
         >
           Search
         </h2>
@@ -39,7 +39,7 @@ export function InsightsSidebar({
             defaultValue={searchTerm}
             placeholder="Search insights..."
             aria-label="Search insights"
-            className="w-full border-b border-dark/25 bg-transparent py-3 pr-10 text-sm outline-none placeholder:text-dark/45 focus:border-primary dark:border-white/25 dark:placeholder:text-white/45"
+            className="w-full border border-dark/20 bg-transparent px-3 py-3 pr-10 text-sm outline-none placeholder:text-dark/45 focus:border-primary dark:border-white/20 dark:placeholder:text-white/45"
           />
           <button
             type="submit"
@@ -54,7 +54,7 @@ export function InsightsSidebar({
       <section aria-labelledby="insight-categories-title">
         <h2
           id="insight-categories-title"
-          className="mb-4 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+          className="mb-4 text-sm font-semibold uppercase tracking-[0.12em]"
         >
           Categories
         </h2>
@@ -104,7 +104,7 @@ export function InsightsSidebar({
       <section aria-labelledby="insight-recent-title">
         <h2
           id="insight-recent-title"
-          className="mb-5 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+          className="mb-5 text-sm font-semibold uppercase tracking-[0.12em]"
         >
           Latest posts
         </h2>
@@ -141,7 +141,7 @@ export function InsightsSidebar({
       <section aria-labelledby="insight-instagram-title">
         <h2
           id="insight-instagram-title"
-          className="mb-4 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+          className="mb-4 text-sm font-semibold uppercase tracking-[0.12em]"
         >
           Instagram
         </h2>
@@ -159,7 +159,7 @@ export function InsightsSidebar({
       <section aria-labelledby="insight-tags-title">
         <h2
           id="insight-tags-title"
-          className="mb-4 border-b border-dark/15 pb-3 text-sm font-semibold uppercase tracking-[0.12em] dark:border-white/15"
+          className="mb-4 text-sm font-semibold uppercase tracking-[0.12em]"
         >
           Tags
         </h2>
