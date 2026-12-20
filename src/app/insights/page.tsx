@@ -104,7 +104,7 @@ export default async function InsightsPage({
                 >
                   <Link
                     href={`/insights/${insight.slug}`}
-                    className="relative block aspect-[16/10] overflow-hidden"
+                    className="relative block aspect-[1000/513] overflow-hidden"
                     aria-label={`Read ${insight.title}`}
                   >
                     <Image
