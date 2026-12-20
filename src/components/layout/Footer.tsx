@@ -78,7 +78,7 @@ export function Footer() {
               </Link>
             </div>
 
-            <div className="md:col-span-3 sm:col-span-6 col-span-12 xl:col-span-2">
+            <div className="md:col-span-3 sm:col-span-6 col-span-6 xl:col-span-2">
               <div className="flex flex-col gap-3 sm:gap-4 w-fit">
                 <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Navigation</p>
                 <div>
@@ -104,7 +104,7 @@ export function Footer() {
               </div>
             </div>
 
-            <div className="md:col-span-4 sm:col-span-6 col-span-12 xl:col-span-2 sm:-translate-x-5">
+            <div className="md:col-span-4 sm:col-span-6 col-span-6 xl:col-span-2 sm:-translate-x-5">
               <div className="flex flex-col gap-3 sm:gap-4 w-fit">
                 <p className="text-white font-semibold text-xs sm:text-sm uppercase tracking-wider mb-1">Capabilities</p>
                 <div>
