@@ -10,6 +10,7 @@ const SLIDE_DURATION_MS = 5300;
 const HERO_SLIDES = [
   {
     image: "/images/home-hero-1.jpg",
+    alt: "Two business professionals reviewing documents together.",
     eyebrow: "STRATEGY · INTELLIGENCE · TRANSFORMATION",
     headline: "A global business transformation",
     highlight: "and value creation advisory.",
@@ -18,6 +19,7 @@ const HERO_SLIDES = [
   },
   {
     image: "/images/home-hero-2.jpg",
+    alt: "A businesswoman shaking hands with a colleague during a meeting.",
     eyebrow: "STRATEGY & VALUE CREATION",
     headline: "From ambition to measurable impact.",
     highlight: "We turn good ideas into lasting results.",
@@ -26,6 +28,7 @@ const HERO_SLIDES = [
   },
   {
     image: "/images/home-hero-3.jpg",
+    alt: "Modern glass office towers viewed from below.",
     eyebrow: "STRATEGY · AI · TRANSFORMATION",
     headline: "Strategy powered by intelligence.",
     highlight: "Transformation built for results.",
@@ -34,6 +37,7 @@ const HERO_SLIDES = [
   },
   {
     image: "/images/home-hero-4.jpg",
+    alt: "A business team discussing ideas around a conference table.",
     eyebrow: "GLOBAL BUSINESS TRANSFORMATION",
     headline: "Clearer strategy.Smarter decisions.",
     highlight: "Stronger results.",
@@ -64,7 +68,7 @@ export function HeroSection() {
 
   return (
     <section className="relative isolate min-h-[100svh] overflow-hidden bg-page-dark text-white">
-      <div aria-hidden="true" className="absolute inset-0">
+      <div className="absolute inset-0">
         {HERO_SLIDES.map((slide, index) => {
           const direction = index % 2 === 0 ? "left" : "right";
           const isActive = index === activeIndex;
@@ -73,7 +77,8 @@ export function HeroSection() {
             <Image
               key={slide.image}
               src={slide.image}
-              alt=""
+              alt={isActive ? slide.alt : ""}
+              aria-hidden={!isActive}
               fill
               priority={index === 0}
               sizes="100vw"
