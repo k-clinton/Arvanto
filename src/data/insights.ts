@@ -73,8 +73,12 @@ export const INSIGHTS: Insight[] = [
           "Risk increases as market or competitive conditions shift.",
           "Energy is wasted on rework, escalation, and repeated discussions.",
         ],
-        quote:
-          "This is not about reckless speed. It is about reducing unnecessary friction between understanding a situation and acting on it.",
+      },
+      {
+        heading: "From delay to momentum",
+        paragraphs: [
+          "Conversely, organisations that decide with clarity and pace free up managerial attention, accelerate value creation, and create a visible sense of momentum. This is not about reckless speed. It is about reducing unnecessary friction between understanding a situation and acting on it.",
+        ],
       },
       {
         heading: "The Four Levers of Decision Velocity",
@@ -116,6 +120,11 @@ export const INSIGHTS: Insight[] = [
           "Percentage of decisions made at the appropriate level (without unnecessary escalation)",
           "Cycle time for key recurring decisions (pricing, capital allocation, hiring, product prioritisation)",
           "Ratio of decisions implemented versus decisions revisited or reversed",
+        ],
+      },
+      {
+        heading: "Make measures actionable",
+        paragraphs: [
           "These metrics turn an abstract concept into a manageable performance system.",
         ],
       },
