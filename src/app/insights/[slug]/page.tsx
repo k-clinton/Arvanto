@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { Icon } from "@iconify/react";
+import { InsightShare } from "@/components/common/InsightShare";
 import { INSIGHTS } from "@/data/insights";
 import { PageHero } from "@/components/common/PageHero";
 
@@ -117,13 +118,16 @@ export default async function InsightDetailPage({ params }: Props) {
             <span className="rounded-full bg-white/55 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-dark/60 dark:bg-white/[0.06] dark:text-white/60">
               {article.category}
             </span>
-            <Link
-              href="/contactus"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-dark transition-colors hover:text-primary dark:text-white"
-            >
-              Discuss this with our team
-              <Icon icon="ph:arrow-up-right-bold" aria-hidden="true" />
-            </Link>
+            <div className="flex items-center gap-6">
+              <InsightShare slug={article.slug} title={article.title} />
+              <Link
+                href="/contactus"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-dark transition-colors hover:text-primary dark:text-white"
+              >
+                Discuss this with our team
+                <Icon icon="ph:arrow-up-right-bold" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </article>
 
