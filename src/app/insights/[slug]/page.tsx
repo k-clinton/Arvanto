@@ -111,16 +111,25 @@ export default async function InsightDetailPage({ params }: Props) {
                   </ul>
                 )}
 
-                {section.image && (
-                  <figure className="my-8 sm:my-10">
-                    <Image
-                      src={section.image.src}
-                      alt={section.image.alt}
-                      width={section.image.width}
-                      height={section.image.height}
-                      sizes="(max-width: 1024px) 100vw, 75vw"
-                      className="h-auto w-full"
-                    />
+                {section.images && (
+                  <figure
+                    className={`my-8 sm:my-10 ${
+                      section.images.length > 1
+                        ? "grid grid-cols-2 gap-3 sm:gap-4"
+                        : ""
+                    }`}
+                  >
+                    {section.images.map((image) => (
+                      <Image
+                        key={image.src}
+                        src={image.src}
+                        alt={image.alt}
+                        width={image.width}
+                        height={image.height}
+                        sizes="(max-width: 1024px) 50vw, 37vw"
+                        className="block h-auto w-full"
+                      />
+                    ))}
                   </figure>
                 )}
               </section>
