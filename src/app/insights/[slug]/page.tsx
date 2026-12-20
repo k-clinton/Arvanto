@@ -74,7 +74,7 @@ export default async function InsightDetailPage({ params }: Props) {
       </PageHero>
 
       <div className="container mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 pb-16 pt-10 sm:gap-14 sm:pt-14 lg:grid-cols-[270px_minmax(0,1fr)] lg:gap-20 lg:pb-24">
-        <aside className="order-2 lg:col-start-1 lg:row-start-1">
+        <aside className="order-2 lg:sticky lg:top-[118px] lg:col-start-1 lg:row-start-1 lg:self-start">
           <InsightsSidebar />
         </aside>
 
