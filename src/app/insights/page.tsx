@@ -181,7 +181,7 @@ export default async function InsightsPage({
           )}
         </section>
 
-        <aside className="order-2 lg:col-start-1 lg:row-start-1">
+        <aside className="order-2 lg:sticky lg:top-[118px] lg:col-start-1 lg:row-start-1 lg:self-start">
           <InsightsSidebar
             searchTerm={searchTerm}
             activeCategory={activeCategory}
