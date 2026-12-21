@@ -10,7 +10,7 @@ const SLIDE_DURATION_MS = 5300;
 const HERO_SLIDES = [
   {
     image: "/images/home-hero-1.jpg",
-    alt: "Two arvanto advisory business professionals reviewing documents together.",
+    alt: "Senior business advisor and younger colleague reviewing strategy on a laptop in a modern office",
     eyebrow: "STRATEGY · INTELLIGENCE · TRANSFORMATION",
     headline: "A global business transformation",
     highlight: "and value creation advisory.",
@@ -19,7 +19,7 @@ const HERO_SLIDES = [
   },
   {
     image: "/images/home-hero-2.jpg",
-    alt: "Arvanto advisory and business consultancy professionals discussing strategy in a modern office.",
+    alt: "Arvanto business advisory professionals discussing corporate strategy and transformation in a contemporary workspace",
     eyebrow: "STRATEGY & VALUE CREATION",
     headline: "From ambition to measurable impact.",
     highlight: "We turn good ideas into lasting results.",
@@ -28,7 +28,7 @@ const HERO_SLIDES = [
   },
   {
     image: "/images/home-hero-3.jpg",
-    alt: "Arvanto advisory and business consultancy professionals working in a modern office.",
+    alt: "Executive team collaborating on business transformation and data-driven decisions in a professional office",
     eyebrow: "STRATEGY · AI · TRANSFORMATION",
     headline: "Strategy powered by intelligence.",
     highlight: "Transformation built for results.",
@@ -37,7 +37,7 @@ const HERO_SLIDES = [
   },
   {
     image: "/images/home-hero-4.jpg",
-    alt: "Arvanto advisory and business consultancy professionals in a modern office setting.",
+    alt: "Business consultancy leaders analysing performance and strategic options in a modern meeting environment",
     eyebrow: "GLOBAL BUSINESS TRANSFORMATION",
     headline: "Clearer strategy.Smarter decisions.",
     highlight: "Stronger results.",
